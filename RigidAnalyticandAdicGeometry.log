@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=latex 2025.10.19)  9 NOV 2026 17:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=latex 2025.10.19)  3 DEC 2026 19:52
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -491,39 +491,39 @@ File: pgflibraryarrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
  (./RigidAnalyticandAdicGeometry.aux)
 \openout1 = `RigidAnalyticandAdicGeometry.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 171.
-LaTeX Font Info:    ... okay on input line 171.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 171.
-LaTeX Font Info:    ... okay on input line 171.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 171.
-LaTeX Font Info:    ... okay on input line 171.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 171.
-LaTeX Font Info:    ... okay on input line 171.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 171.
-LaTeX Font Info:    ... okay on input line 171.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 171.
-LaTeX Font Info:    ... okay on input line 171.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 171.
-LaTeX Font Info:    ... okay on input line 171.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 172.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 172.
+LaTeX Font Info:    ... okay on input line 172.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 172.
+LaTeX Font Info:    ... okay on input line 172.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 172.
+LaTeX Font Info:    ... okay on input line 172.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 172.
+LaTeX Font Info:    ... okay on input line 172.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 172.
+LaTeX Font Info:    ... okay on input line 172.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 172.
+LaTeX Font Info:    ... okay on input line 172.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 172.
+LaTeX Font Info:    ... okay on input line 172.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 173.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 172.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 173.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 172.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 173.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/jknapltx/ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
-LaTeX Font Info:    Trying to load font information for U+stmry on input line 172.
+LaTeX Font Info:    Trying to load font information for U+stmry on input line 173.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/stmaryrd/Ustmry.fd)
 
 [1
 
 ]
-LaTeX Font Info:    Trying to load font information for U+euf on input line 245.
+LaTeX Font Info:    Trying to load font information for U+euf on input line 246.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/ueuf.fd
 File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
 )
@@ -559,12 +559,12 @@ File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
 [16]
 
 [17]
-Overfull \hbox (16.55336pt too wide) detected at line 1003
+Overfull \hbox (16.55336pt too wide) detected at line 1004
 []
  []
 
 
-Overfull \hbox (6.49623pt too wide) in paragraph at lines 1003--1005
+Overfull \hbox (6.49623pt too wide) in paragraph at lines 1004--1006
 \OT1/cmr/m/n/10 Therefore, Lemma 1.1.2[] can in-deed be ap-plied. That the in-duced map $[](\OML/cmm/m/it/10 R\OT1/cmr/m/n/10 ) []
  []
 
@@ -589,14 +589,14 @@ Overfull \hbox (6.49623pt too wide) in paragraph at lines 1003--1005
 [26]
 
 [27]
-Overfull \hbox (8.90308pt too wide) in paragraph at lines 1501--1502
+Overfull \hbox (8.90308pt too wide) in paragraph at lines 1502--1503
 []\OT1/cmr/m/n/10 Let $\OML/cmm/m/it/10 U \OMS/cmsy/m/n/10 2 \U/rsfs/m/n/10 O[]$\OT1/cmr/m/n/10 . $\OML/cmm/m/it/10 U$\OT1/cmr/m/n/10 -sieve $\U/rsfs/m/n/10 S$ \OT1/cmr/m/n/10 is ad-mis-si-ble (de-noted by $\U/rsfs/m/n/10 S \U/msa/m/n/10 ^^O \OML/cmm/m/it/10 U$\OT1/cmr/m/n/10 ) by the Grothendieck
  []
 
 
 
 [28]
-Overfull \hbox (5.6956pt too wide) detected at line 1557
+Overfull \hbox (5.6956pt too wide) detected at line 1558
 \OMS/cmsy/m/n/10 T[] \OT1/cmr/m/n/10 = []
  []
 
@@ -611,7 +611,7 @@ Overfull \hbox (5.6956pt too wide) detected at line 1557
 [32]
 
 [33]
-Overfull \hbox (8.0005pt too wide) in paragraph at lines 1775--1776
+Overfull \hbox (8.0005pt too wide) in paragraph at lines 1776--1777
 []\OT1/cmr/m/n/10 One has an equiv-a-lence of cat-e-gory be-tween sheaves on $\OML/cmm/m/it/10 X$ \OT1/cmr/m/n/10 (for the Grothendieck
  []
 
@@ -634,14 +634,14 @@ Overfull \hbox (8.0005pt too wide) in paragraph at lines 1775--1776
 [41]
 
 [42]
-Overfull \hbox (3.44684pt too wide) in paragraph at lines 2212--2214
+Overfull \hbox (3.44684pt too wide) in paragraph at lines 2213--2215
 \OT1/cmr/m/n/10 Since $\OML/cmm/m/it/10  [] \U/euf/m/n/10 p \OMS/cmsy/m/n/10 62 \OML/cmm/m/it/10 R; v\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 \OT1/cmr/m/n/10 ) \OML/cmm/m/it/10 > \OT1/cmr/m/n/10 1$. By the def-i-ni-tion, $\OML/cmm/m/it/10 K[]$ \OT1/cmr/m/n/10 con-tains $\OML/cmm/m/it/10 A[]$ \OT1/cmr/m/n/10 as $\OML/cmm/m/it/10 A[] [] \U/euf/m/n/10 p \OMS/cmsy/m/n/10 ^^R
  []
 
 
 
 [43]
-Overfull \hbox (17.81738pt too wide) in paragraph at lines 2266--2267
+Overfull \hbox (17.81738pt too wide) in paragraph at lines 2267--2268
 []\OT1/cmr/bx/n/10 Proposition 3.2.10. []\OT1/cmr/m/n/10 If $\OML/cmm/m/it/10 A$ \OT1/cmr/m/n/10 con-tains an open sub-ring $\OML/cmm/m/it/10 B$ \OT1/cmr/m/n/10 sat-is-fy-ing one of (oifin),(oisq),
  []
 
@@ -668,7 +668,7 @@ Overfull \hbox (17.81738pt too wide) in paragraph at lines 2266--2267
 [53]
 
 [54]
-Overfull \hbox (1.06966pt too wide) in paragraph at lines 2743--2744
+Overfull \hbox (1.06966pt too wide) in paragraph at lines 2744--2745
 []\OT1/cmr/bx/n/10 Remark 3.3.1. []\OT1/cmr/m/n/10 For any topo-log-i-cal ring $\OML/cmm/m/it/10 A$\OT1/cmr/m/n/10 , $\OML/cmm/m/it/10 A[]$ \OT1/cmr/m/n/10 is a topo-log-i-cal ring $\OML/cmm/m/it/10 A$ \OT1/cmr/m/n/10 equipped
  []
 
@@ -693,7 +693,7 @@ Overfull \hbox (1.06966pt too wide) in paragraph at lines 2743--2744
 [63]
 
 [64]
-Overfull \hbox (11.7227pt too wide) in paragraph at lines 3227--3228
+Overfull \hbox (11.7227pt too wide) in paragraph at lines 3228--3229
 []\OT1/cmr/m/n/10 If $\OML/cmm/m/it/10 C \OMS/cmsy/m/n/10 ^^R \OML/cmm/m/it/10 A$ \OT1/cmr/m/n/10 is an open sub-ring, $\OML/cmm/m/it/10 C\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 X[]; []  ; X[]\OT1/cmr/m/n/10 ]$ is an open sub-ring of $\OML/cmm/m/it/10 A\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 X[]; []  ; X[]\OT1/cmr/m/n/10 ]$. 
  []
 
@@ -704,19 +704,19 @@ Overfull \hbox (11.7227pt too wide) in paragraph at lines 3227--3228
 [66]
 
 [67]
-Overfull \hbox (3.51395pt too wide) detected at line 3344
+Overfull \hbox (3.51395pt too wide) detected at line 3345
 [][]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 A\OMS/cmsy/m/n/10 h\OML/cmm/m/it/10 X[]; []  ; X[]\OMS/cmsy/m/n/10 i\OML/cmm/m/it/10 ; B\OT1/cmr/m/n/10 ) [] [][](\OML/cmm/m/it/10 A\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 X[]; []  ; X[]\OT1/cmr/m/n/10 ]\OML/cmm/m/it/10 ; B\OT1/cmr/m/n/10 ) [] (\OML/cmm/m/it/10 B[]\OT1/cmr/m/n/10 )[]\OML/cmm/m/it/10 :
  []
 
 
-Overfull \hbox (14.18936pt too wide) in paragraph at lines 3373--3375
+Overfull \hbox (14.18936pt too wide) in paragraph at lines 3374--3376
 \OT1/cmr/m/n/10 If $\OMS/cmsy/m/n/10 F[]$ \OT1/cmr/m/n/10 is rep-re-sentable, we will de-note the rep-re-sent-ing ob-ject to be $(\OMS/cmsy/m/n/10 O[]\OT1/cmr/m/n/10 (
 )\OML/cmm/m/it/10 ; \OMS/cmsy/m/n/10 O[]\OT1/cmr/m/n/10 (
 ))$. 
  []
 
 
-Overfull \hbox (17.56857pt too wide) in paragraph at lines 3380--3381
+Overfull \hbox (17.56857pt too wide) in paragraph at lines 3381--3382
 []\OT1/cmr/bx/n/10 Theorem 3.4.1. []\OT1/cmr/m/n/10 Let $\OML/cmm/m/it/10 A \OT1/cmr/m/n/10 = (\OML/cmm/m/it/10 A[]; A[]\OT1/cmr/m/n/10 )$, $\OML/cmm/m/it/10 X \OT1/cmr/m/n/10 = [](\OML/cmm/m/it/10 A[]; A[]\OT1/cmr/m/n/10 )$, and $
  = \OMS/cmsy/m/n/10 R[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 f[]\OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 f[]; []  ; f[]\OT1/cmr/m/n/10 )$
  []
@@ -724,24 +724,24 @@ Overfull \hbox (17.56857pt too wide) in paragraph at lines 3380--3381
 
 
 [68]
-Overfull \hbox (17.55118pt too wide) in paragraph at lines 3399--3401
+Overfull \hbox (17.55118pt too wide) in paragraph at lines 3400--3402
 \OT1/cmr/m/n/10 Propo-si-tion 3.4.2[], we see that $\OML/cmm/m/it/10 A[]\OMS/cmsy/m/n/10 h\OML/cmm/m/it/10 X[]; []  ; X[]\OMS/cmsy/m/n/10 i \OT1/cmr/m/n/10 + \OML/cmm/m/it/10 J$ \OT1/cmr/m/n/10 is open. Since $\OML/cmm/m/it/10 A[]\OMS/cmsy/m/n/10 h\OML/cmm/m/it/10 X[]; []  ; X[]\OMS/cmsy/m/n/10 i \OT1/cmr/m/n/10 +
  []
 
 
-Overfull \hbox (16.20413pt too wide) in paragraph at lines 3417--3420
+Overfull \hbox (16.20413pt too wide) in paragraph at lines 3418--3421
 \OT1/cmr/m/n/10 As $\OML/cmm/m/it/10 f[]$ \OT1/cmr/m/n/10 is a unit in $\OML/cmm/m/it/10 B[]$ \OT1/cmr/m/n/10 by con-struc-tion, we have $\OML/cmm/m/it/10 y\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 b\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 f[]\OT1/cmr/m/n/10 )) \OMS/cmsy/m/n/10 6\OT1/cmr/m/n/10 = 0$. Hence $[](\OML/cmm/m/it/10 b\OT1/cmr/m/n/10 )([](\OML/cmm/m/it/10 B\OT1/cmr/m/n/10 )) \OMS/cmsy/m/n/10 ^^R
  []
 
 
 
 [69]
-Overfull \hbox (0.63686pt too wide) in paragraph at lines 3434--3436
+Overfull \hbox (0.63686pt too wide) in paragraph at lines 3435--3437
 \OT1/cmr/m/n/10 Using the den-sity of $\OML/cmm/m/it/10 A[]\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 X[]; []  ; X[]\OT1/cmr/m/n/10 ]$ in $\OML/cmm/m/it/10 A[]\OMS/cmsy/m/n/10 h\OML/cmm/m/it/10 X[]; []  ; X[]\OMS/cmsy/m/n/10 i$ \OT1/cmr/m/n/10 by Propo-si-tion 3.4.4[].b,
  []
 
 
-Overfull \hbox (0.94347pt too wide) in paragraph at lines 3472--3474
+Overfull \hbox (0.94347pt too wide) in paragraph at lines 3473--3475
 []\OT1/cmr/bx/n/10 Corollary 3.4.5. []\OT1/cmr/m/n/10 Let $\OML/cmm/m/it/10 A \OT1/cmr/m/n/10 = (\OML/cmm/m/it/10 A[]; A[]\OT1/cmr/m/n/10 )$, $\OML/cmm/m/it/10 X \OT1/cmr/m/n/10 = [](\OML/cmm/m/it/10 A[]; A[]\OT1/cmr/m/n/10 )\OML/cmm/m/it/10 ; \OT1/cmr/m/n/10 
  = \OMS/cmsy/m/n/10 R[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 f[]\OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 f[]; []  ; f[]\OT1/cmr/m/n/10 )$
  []
@@ -749,7 +749,7 @@ Overfull \hbox (0.94347pt too wide) in paragraph at lines 3472--3474
 
 
 [70]
-Overfull \hbox (45.93504pt too wide) in paragraph at lines 3492--3494
+Overfull \hbox (45.93504pt too wide) in paragraph at lines 3493--3495
 \OML/cmm/m/it/10 X[] \OT1/cmr/m/n/10 = []$ in $\OML/cmm/m/it/10 B[]$\OT1/cmr/m/n/10 , the im-age of $\OML/cmm/m/it/10 A[] \OMS/cmsy/m/n/10 ! \OML/cmm/m/it/10 B[]$ \OT1/cmr/m/n/10 does con-tain ev-ery el-e-ments of $\OML/cmm/m/it/10 f[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 A\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 X[]; []  ; X[]\OT1/cmr/m/n/10 ] +
  []
 
@@ -760,14 +760,14 @@ Overfull \hbox (45.93504pt too wide) in paragraph at lines 3492--3494
 [72]
 
 [73]
-Overfull \hbox (29.52766pt too wide) in paragraph at lines 3608--3609
+Overfull \hbox (29.52766pt too wide) in paragraph at lines 3609--3610
 []\OT1/cmr/bx/n/10 Theorem 3.4.3. []\OT1/cmr/m/n/10 In the set-ting of Corol-lary 3.4.5[], let $^^B \OMS/cmsy/m/n/10 2 [][]\OML/cmm/m/it/10 ; C \OT1/cmr/m/n/10 = (\U/rsfs/m/n/10 O[]\OT1/cmr/m/n/10 (^^B)\OML/cmm/m/it/10 ; \U/rsfs/m/n/10 O[]\OT1/cmr/m/n/10 (^^B))$.
  []
 
 
 
 [74]
-Overfull \hbox (11.074pt too wide) in paragraph at lines 3671--3672
+Overfull \hbox (23.12848pt too wide) in paragraph at lines 3680--3681
  [] 
  []
 
@@ -778,7 +778,7 @@ Overfull \hbox (11.074pt too wide) in paragraph at lines 3671--3672
 [76]
 
 [77]
-Overfull \hbox (5.8619pt too wide) in paragraph at lines 3769--3770
+Overfull \hbox (5.8619pt too wide) in paragraph at lines 3782--3783
 []\OT1/cmr/m/n/10 Every sub-mod-ule of a topo-log-i-cally Noethe-rian mod-ule is topo-log-i-cally Noethe-
  []
 
@@ -809,35 +809,45 @@ Overfull \hbox (5.8619pt too wide) in paragraph at lines 3769--3770
 [89]
 
 [90]
-Overfull \hbox (4.76306pt too wide) in paragraph at lines 4393--4394
+
+[91]
+Overfull \hbox (4.76306pt too wide) in paragraph at lines 4406--4407
 \OT1/cmr/m/n/10 In this case, if $\OML/cmm/m/it/10 A[]$ \OT1/cmr/m/n/10 is a com-plete Tate ring and all rings of the form $\OML/cmm/m/it/10 A[]\OMS/cmsy/m/n/10 h\OML/cmm/m/it/10 X[]; []  ; X[]\OMS/cmsy/m/n/10 i$
  []
 
 
-Overfull \hbox (2.34795pt too wide) in paragraph at lines 4410--4410
+Overfull \hbox (2.34795pt too wide) in paragraph at lines 4423--4423
 []\OT1/cmr/bx/n/14.4 Ultrametric Fields and Ul-tra-met-ric Func-tional
  []
 
 
-
-[91]
 
 [92]
 
 [93]
 
 [94]
-Overfull \hbox (61.6221pt too wide) in paragraph at lines 4606--4607
-\OT1/cmr/m/n/10 with lead-ing term $1$) or, equiv-a-lently $\OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 f \OMS/cmsy/m/n/10 2 \OML/cmm/m/it/10 K\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 T\OT1/cmr/m/n/10 ] \OMS/cmsy/m/n/10 j []g$\OT1/cmr/m/n/10 . 
+Overfull \hbox (8.06833pt too wide) in paragraph at lines 4597--4598
+[]\OT1/cmr/m/n/10 For a suit-able ba-sis $(\OML/cmm/m/it/10 b[]\OT1/cmr/m/n/10 )[]$ of $\OML/cmm/m/it/10 V$\OT1/cmr/m/n/10 , $[]$ is equiv-a-lent to $[][] \OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 ^^U[]\OMS/cmsy/m/n/10 j$\OT1/cmr/m/n/10 . 
  []
 
 
 
 [95]
+Overfull \hbox (1.9794pt too wide) in paragraph at lines 4655--4656
+[]\OT1/cmr/bx/n/10 Proposition 5.2.4. []\OT1/cmr/m/n/10 A fi-nite di-men-sional normed $\U/msb/m/n/10 K$\OT1/cmr/m/n/10 -vectorspace is weakly Carte-
+ []
+
+
 
 [96]
-Overfull \hbox (22.49202pt too wide) in paragraph at lines 4686--4689
-\OT1/cmr/m/n/10 the co-ef-fi-cient of $\OML/cmm/m/it/10 X[]; '\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 f[]\OT1/cmr/m/n/10 )$ is $\OMS/cmsy/m/n/10 ^^F\OML/cmm/m/it/10 f[]$ \OT1/cmr/m/n/10 and all $\OML/cmm/m/it/10 ^^L \OMS/cmsy/m/n/10 2 \U/msb/m/n/10 N[]$ \OT1/cmr/m/n/10 dif-fer-ent from $(0\OML/cmm/m/it/10 ; []  ; \OT1/cmr/m/n/10 0\OML/cmm/m/it/10 ; w\OT1/cmr/m/n/10 ([]\OML/cmm/m/it/10 ; []\OT1/cmr/m/n/10 ))$
+Overfull \hbox (5.75395pt too wide) in paragraph at lines 4696--4697
+[]\OT1/cmr/m/n/10 Every mor-phism $\OML/cmm/m/it/10 A [] B$ \OT1/cmr/m/n/10 be-tween fi-nite di-men-sional $\U/msb/m/n/10 K$\OT1/cmr/m/n/10 -algebra is non-expansive
+ []
+
+
+Overfull \hbox (8.97427pt too wide) in paragraph at lines 4714--4716
+\OML/cmm/m/it/10 C\OMS/cmsy/m/n/10 k\OML/cmm/m/it/10 a\OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 A\OMS/cmsy/m/n/10 kk\OML/cmm/m/it/10 b\OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 B\OMS/cmsy/m/n/10 k$ \OT1/cmr/m/n/10 where ($\OMS/cmsy/m/n/10 k ^^A j\OML/cmm/m/it/10 A\OMS/cmsy/m/n/10 k$ \OT1/cmr/m/n/10 is given by [], this holds with $\OML/cmm/m/it/10 C \OT1/cmr/m/n/10 = [][] \OMS/cmsy/m/n/10 k\OML/cmm/m/it/10 b[]b[]\OMS/cmsy/m/n/10 k$
  []
 
 
@@ -847,29 +857,116 @@ Overfull \hbox (22.49202pt too wide) in paragraph at lines 4686--4689
 [98]
 
 [99]
+Overfull \hbox (61.6221pt too wide) in paragraph at lines 4824--4825
+\OT1/cmr/m/n/10 with lead-ing term $1$) or, equiv-a-lently $\OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 f \OMS/cmsy/m/n/10 2 \OML/cmm/m/it/10 K\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 T\OT1/cmr/m/n/10 ] \OMS/cmsy/m/n/10 j []g$\OT1/cmr/m/n/10 . 
+ []
+
+
 
 [100]
-Underfull \hbox (badness 3514) in paragraph at lines 4896--4897
-[]\OT1/cmr/m/n/10 Siegfried Bosch and Ul-rich G^^?untzer and Rein-hold Rem-mert \OT1/cmr/m/it/10 Non-
+Overfull \hbox (22.49202pt too wide) in paragraph at lines 4904--4907
+\OT1/cmr/m/n/10 the co-ef-fi-cient of $\OML/cmm/m/it/10 X[]; '\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 f[]\OT1/cmr/m/n/10 )$ is $\OMS/cmsy/m/n/10 ^^F\OML/cmm/m/it/10 f[]$ \OT1/cmr/m/n/10 and all $\OML/cmm/m/it/10 ^^L \OMS/cmsy/m/n/10 2 \U/msb/m/n/10 N[]$ \OT1/cmr/m/n/10 dif-fer-ent from $(0\OML/cmm/m/it/10 ; []  ; \OT1/cmr/m/n/10 0\OML/cmm/m/it/10 ; w\OT1/cmr/m/n/10 ([]\OML/cmm/m/it/10 ; []\OT1/cmr/m/n/10 ))$
  []
 
 
 
 [101]
 
-[102] (./RigidAnalyticandAdicGeometry.aux)
+[102]
+
+[103]
+
+[104]
+
+[105]
+
+[106]
+Overfull \hbox (2.42087pt too wide) in paragraph at lines 5166--5167
+[]\OT1/cmr/bx/n/10 Definition 6.1.5. []\OT1/cmr/m/n/10 For $\OML/cmm/m/it/10 k \OT1/cmr/m/n/10 = \U/msb/m/n/10 K[]\OML/cmm/m/it/10 =\U/msb/m/n/10 K[]$\OT1/cmr/m/n/10 , and de-fine $[] \U/msb/m/n/10 T[] \OMS/cmsy/m/n/10 ! [] \OML/cmm/m/it/10 k\OT1/cmr/m/n/10 [\OML/cmm/m/it/10 X[]; []  ; X[]\OT1/cmr/m/n/10 ]$
+ []
+
+
+
+[107]
+
+[108]
+
+[109]
+Overfull \hbox (1.00171pt too wide) in paragraph at lines 5275--5276
+[]\OT1/cmr/m/n/10 Assume in ad-di-tion that $\OML/cmm/m/it/10 A$ \OT1/cmr/m/n/10 is a do-main. Ap-ply-ing Propo-
+ []
+
+
+
+[110]
+
+[111]
+
+[112]
+
+[113]
+
+[114]
+
+[115]
+
+[116]
+
+[117]
+
+[118]
+
+[119]
+
+[120]
+
+[121]
+
+[122]
+
+[123]
+
+[124]
+Overfull \hbox (73.58415pt too wide) detected at line 5982
+\OMS/cmsy/m/n/10 R[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 b[]; sa[]\OT1/cmr/m/n/10 ) \OMS/cmsy/m/n/10 \ R[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 s[]a[]\OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 b[]\OT1/cmr/m/n/10 ) \OMS/cmsy/m/n/10 ^^R R[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 s[]a[]\OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 sa[]\OT1/cmr/m/n/10 ) \OMS/cmsy/m/n/10 ^^R R[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 s[]\OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 s\OT1/cmr/m/n/10 ) = \OMS/cmsy/m/n/10 R[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 s\OMS/cmsy/m/n/10 j\OT1/cmr/m/n/10 1) = \OMS/cmsy/m/n/10 ;\OML/cmm/m/it/10 :
+ []
+
+
+
+[125]
+
+LaTeX Warning: Reference `equation_36_5' on page 126 undefined on input line 6019.
+
+
+
+[126]
+
+LaTeX Warning: Reference `equation_38_5' on page 127 undefined on input line 6073.
+
+
+Underfull \hbox (badness 3514) in paragraph at lines 6083--6084
+[]\OT1/cmr/m/n/10 Siegfried Bosch and Ul-rich G^^?untzer and Rein-hold Rem-mert \OT1/cmr/m/it/10 Non-
+ []
+
+
+
+[127] (./RigidAnalyticandAdicGeometry.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
  ) 
 Here is how much of TeX's memory you used:
- 18274 strings out of 473191
- 381520 string characters out of 5715825
- 856892 words of memory out of 5000000
- 41195 multiletter control sequences out of 15000+600000
- 572862 words of font info for 95 fonts, out of 8000000 for 9000
+ 18372 strings out of 473191
+ 383032 string characters out of 5715825
+ 857961 words of memory out of 5000000
+ 41291 multiletter control sequences out of 15000+600000
+ 573481 words of font info for 97 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 116i,26n,121p,903b,1148s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 116i,26n,121p,1672b,1148s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on RigidAnalyticandAdicGeometry.dvi (102 pages, 509160 bytes).
+Output written on RigidAnalyticandAdicGeometry.dvi (127 pages, 619376 bytes).

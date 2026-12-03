@@ -1,11 +1,11 @@
 # Fdb version 4
-["dvipdf"] 1794242558.30426 "RigidAnalyticandAdicGeometry.dvi" "RigidAnalyticandAdicGeometry.pdf" "RigidAnalyticandAdicGeometry" 1794242558.70761 0
-  "RigidAnalyticandAdicGeometry.dvi" 1794242558.26876 509160 e14aa316dce7f2123f54da059eb263a4 "latex"
+["dvipdf"] 1796323953.74264 "RigidAnalyticandAdicGeometry.dvi" "RigidAnalyticandAdicGeometry.pdf" "RigidAnalyticandAdicGeometry" 1796323954.1416 0
+  "RigidAnalyticandAdicGeometry.dvi" 1796323953.70871 619376 5d4cd4e65e6a1351ac42e234ed462247 "latex"
   (generated)
   "RigidAnalyticandAdicGeometry.pdf"
   (rewritten before read)
-["latex"] 1794242557.01048 "/Users/tsurugi/Desktop/Universities/UniBonn/Semester5/V4A6-RigidAnalyticGeometryII/Note/RigidAnalyticandAdicGeometry.tex" "RigidAnalyticandAdicGeometry.dvi" "RigidAnalyticandAdicGeometry" 1794242558.70645 0
-  "/Users/tsurugi/Desktop/Universities/UniBonn/Semester5/V4A6-RigidAnalyticGeometryII/Note/RigidAnalyticandAdicGeometry.tex" 1794242556.78324 323208 656be15461f03fc9bab09d7dd86df15e ""
+["latex"] 1796323952.78409 "/Users/tsurugi/Desktop/Universities/UniBonn/Semester5/V4A6-RigidAnalyticGeometryII/Note/RigidAnalyticandAdicGeometry.tex" "RigidAnalyticandAdicGeometry.dvi" "RigidAnalyticandAdicGeometry" 1796323954.14047 0
+  "/Users/tsurugi/Desktop/Universities/UniBonn/Semester5/V4A6-RigidAnalyticGeometryII/Note/RigidAnalyticandAdicGeometry.tex" 1796323951.43969 399602 84700d0bd87138d57fe256c33f037a9b ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm" 1136768653 1536 e07581a4bb3136ece9eeb4c3ffab8233 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
@@ -21,6 +21,8 @@
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm" 1246382020 940 228d6584342e91276bf566bcf9716b83 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm" 1136768653 1328 c834bbb027764024c09d3d2bf908b5f0 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm" 1136768653 1324 c910af8c371558dc20f2d7822f66fe64 ""
+  "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx5.tfm" 1136768653 1332 f817c21a1ba54560425663374f1b651a ""
+  "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx7.tfm" 1136768653 1336 3125ccb448c1a09074e3aa4a9832f130 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmex10.tfm" 1136768653 992 662f679a0b3d2d53c1b94050fdaa3f50 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm" 1136768653 1524 4414a8315f39513458b80dfc63bff03a ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmmi6.tfm" 1136768653 1512 f21f83efb36853c0b70002322c1ab3ad ""
@@ -161,8 +163,8 @@
   "/usr/local/texlive/2025/texmf-dist/web2c/texmf.cnf" 1739380943 42148 61becc7c670cd061bb319c643c27fdd4 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/latex.fmt" 1760893821 3345650 f2179b917b551c7214098855962de784 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "RigidAnalyticandAdicGeometry.aux" 1794242558.26745 19533 d944bcc357866ff859bee5746cb44bf0 "latex"
-  "RigidAnalyticandAdicGeometry.tex" 1794242556.78324 323208 656be15461f03fc9bab09d7dd86df15e ""
+  "RigidAnalyticandAdicGeometry.aux" 1796323953.70746 25385 782a7c41995703c6f5734e4159143b09 "latex"
+  "RigidAnalyticandAdicGeometry.tex" 1796323951.43969 399602 84700d0bd87138d57fe256c33f037a9b ""
   (generated)
   "RigidAnalyticandAdicGeometry.aux"
   "RigidAnalyticandAdicGeometry.dvi"

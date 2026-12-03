@@ -149,6 +149,7 @@ mysymbol/.style={start anchor=center,end anchor=center,draw=none}
 \newcommand{\cF}[0]{\mathcal{F}}
 \newcommand{\cG}[0]{\mathcal{G}}
 \newcommand{\nat}[0]{\mathrm{nat}}
+\newcommand{\Aff}[0]{\mathrm{Aff}}
 \newcommand{\tand}[0]{\text{ and }}
 \newcommand{\tor}[0]{\text{ or }}
 \newcommand{\dcirc}[0]{{\circ\circ}}
@@ -996,7 +997,7 @@ This would work and was shown by Huber. This approach will not be taken in this 
     \begin{align*}
         [g\in\cR(f_0|f_1,\cdots,f_m)]\Leftrightarrow&\ab{f_0}_g\not=0 \text{ and for all $i=1,\cdots,m$, $\ab{f_i}_g\leq \ab{f_0}_g$},\\
         \stackrel{\text{By \eqref{proposition_6_1_1}}}{\Leftrightarrow}& (\ab{f_0}_x)_{x\in X}/\sim_\U \not=0\text{ and }(\ab{f_i}_x)_{x\in X}/\sim_\U\leq (\ab{f_0}_x)_{x\in X}/\sim_\U,\\
-        \stackrel{\substack{\text{Def. $\U$-equivalence}}}{\Leftrightarrow}& \{x\in X\sep \ab{f_0}_x\not=0\}\in\U\tand\\
+        \stackrel{\substack{\text{Def. $\U$-equiv.}}}{\Leftrightarrow}& \{x\in X\sep \ab{f_0}_x\not=0\}\in\U\tand\\
         &\forall i=1,\cdots,m,\{x\in X\sep \ab{f_i(x)}\leq \vert f_0(x)\vert\}\in\U,\\
         \stackrel{\text{Def. filters }}{\Leftrightarrow}& \{x\in X\sep \ab{f_0}_x\not=0\}\cap\bigcap_{i=1}^m \{x\in X\sep \ab{f_i(x)}\leq\ab{f_0(x)}\}\in\U,\\
         \stackrel{\text{Def. rational open}}{\Leftrightarrow}&\cR(f_0\sep f_1,\cdots,f_m)\in\U.
@@ -3636,38 +3637,46 @@ is bijective using the definition and the bijectivity of $\beta$. Thus the compo
 
 \begin{definition}
     \label{definition_26_1}
-    Let $A$ be a complete Tate ring, we call $P\in A\langle T\rangle$, $(A,T)$-distinguished of degree $d$ if $P_d\in A^\times$ and ${\frac {P_i} {P_d}}$ belongs to $A^\circ$ if $0\leq i\leq d$, if othewise $i>d$, then it belongs to $A^{\dcirc}$.
+    Let $A$ be a complete Tate ring. An element$P\in A\langle T\rangle$ is said to be $(A,T)$-distinguished of degree $d\in\Z_{\geq0}$ if the coefficients satisfy the following conditions.
+    \begin{enumerate}[i.]
+    \item $P_d\in A^\times$,
+    \item $0\leq i\leq d\Rightarrow {\frac {P_i} {P_d}}\in A^\circ$,
+    \item $i>d\Rightarrow {\frac {P_i} {P_d}}\in A^\dcirc$.
+    \end{enumerate}
+    %$P_d\in A^\times$ and ${\frac {P_i} {P_d}}$ belongs to $A^\circ$ if $0\leq i\leq d$, if othewise $i>d$, then it belongs to $A^{\dcirc}$.
 \end{definition}
 
 \begin{lemma}
     \label{lemma_26_1}
     Let $R$ be a ring with the discrete topology. Given 
     \begin{enumerate}
-      \item $I\subseteq R$ a nilpotent ideal,
-      \item $M$, a $R$-module,
-      \item $P(T) = \sum_{i=0}^NP_iT^i\in R[T]$,
+      \item $I\subseteq R$ a nilpotent ideal (i.e. there is $k\in\N$ with $I^k=(0)$),
+      \item an $R$-module $M$,
+      \item a polynomial $P(T) = \sum_{i=0}^NP_iT^i\in R[T]$,
       \item $d\in\N$,
     \end{enumerate}
-    such that 
+    satisfying
     \begin{equation*}
       P_d\in R^\times, l>d\Rightarrow P_l\in I.
     \end{equation*}
     %Let $R$ be a (discrete topology) ring, $I\subseteq R$ be a nilpotent ideal, $M$ be a $R$-module, $P = \sum_{i=0}^NP_iT^i\in R[T]$, and $d\in\N$ such tha $P_d\in R^\times$ and $P_j\in I$ for any $j>d$. 
     Then 
     \begin{equation*}
-        M^d\ni(m_0,\cdots,m_{d-1})\mapsto \left(\sum_{i=0}^{d-1}m_iT^i\right)\mod (P)_{M[T]} \in M[T]/(P)_{M[T]}.
+        M^d\ni(m_0,\cdots,m_{d-1})\mapsto \left(\sum_{i=0}^{d-1}m_iT^i\right)\mod (P){M[T]} \in M[T]/(P){M[T]}.
     \end{equation*}
     is bijective.
 \end{lemma}
 
 \begin{proof}
-    The proof proceeds induction on $k$ such that $I^{k} = 0$. If this holds with $k=0$, then $I=0$ hence $P_i=0$ for $i>d$ and since $P_d$ is a unit in $R$, the assertion is a straitforward polynomial division with remainders.
-    \par Let $I^k = 0$ with $k>0$ and suppose the assertion is shown for $R'$ and $I'$ with $I^{k-1} = 0$. In particular, it holds for $R' = R/I^{k-1}$, $I' = I/I^{k-1}$ and the image of $P$ in $R'$. Let $M' = IM, M'' = M/M'$. These are $R'$-modules and the claim holds for them. 
+    The proof proceeds induction on $k$ such that $I^{k} = 0$. 
+    \par\textbf{Base case : $k=0$} Hence $I=0$ so $P_i=0$ for $i>d$ and since $P_d$ is a unit in $R$, the assertion is a straitforward polynomial division with remainders.
+    \par\textbf{Induction step} Let $I^k = 0$ with $k>0$. Let $R' = R/I^{k-1}$ and $I'=I/I^{k-1}$, and set $M' = M/IM$ and $M'' = M/M'$. Note that $M'$ is naturally a $R'$-module as $I^{k-1}M' = I^kM = 0$. Thus, we can apply the induction hypothesis to $M',M''$. 
+    %suppose the assertion is shown for $R'$ and $I'$ with $I^{k-1} = 0$. In particular, it holds for $R' = R/I^{k-1}$, $I' = I/I^{k-1}$ and the image of $P$ in $R'$. Let $M' = IM, M'' = M/M'$. These are $R'$-modules and the claim holds for them. 
     Now consider the diagram,
     \begin{center}
         \begin{tikzcd}
 0 \arrow[r] & {M'}^d \arrow[r] \arrow[d]          & M^d \arrow[r] \arrow[d]           & {M''}^d \arrow[r] \arrow[d]           & 0 \\
-0 \arrow[r] & {{M'}^d[T]/P\cdot {M'}^d} \arrow[r] & {{M}^d[T]/P\cdot {M}^d} \arrow[r] & {{M''}^d[T]/P\cdot {M''}^d} \arrow[r] & 0
+0 \arrow[r] & {{M'}[T]/(P) {M'}[T]} \arrow[r] & {{M}[T]/(P){M}[T]} \arrow[r] & {{M''}[T]/(P) {M''}[T]} \arrow[r] & 0
 \end{tikzcd}
     \end{center}
     and the claim for $M$ follows from the five lemma.
@@ -3675,33 +3684,37 @@ is bijective using the definition and the bijectivity of $\beta$. Thus the compo
 
 \begin{lemma}
     \label{lemma_26_2}
-    Let $A$ be complete with respect to the $i$-adic topology, where $I\subseteq A$ is a finitely generated ideal (hence $I\subseteq A^\dcirc$). 
-    Let $P = \sum_{k=0}^\infty P_k T^k\in A\langle T\rangle$ and $d\in\N$ be such that $P_d\in A^\times$ and $P_k\in A^\dcirc$ for $k>d$. Then $P\cdot A\langle T\rangle$ is closed in $A\langle T\rangle$.
+    Let $A$ be complete with respect to the $I$-adic topology, where $I\subseteq A$ is a finitely generated ideal (hence $I\subseteq A^\dcirc$). 
+    Let $P = \sum_{k=0}^\infty P_k T^k\in A\langle T\rangle$ and $d\in\N$ be such that $P_d\in A^\times$ and $P_k\in A^\dcirc$ for $k>d$. Then $(P)A\langle T\rangle$ is closed in $A\langle T\rangle$.
 \end{lemma}
 
 \begin{proof}
-    By assumption, $A\stackrel{\simeq}{\to}\varprojlim A/I^j$ and $A\langle T\rangle\stackrel{\simeq}{\to}\varprojlim(A/I^j)[T]$. By Lemma \ref{lemma_26_1}, 
+    By assumption, 
+    \begin{equation*}
+    A\stackrel{\simeq}{\to}\varprojlim A/I^j,A\langle T\rangle\stackrel{\simeq}{\to}\varprojlim(A/I^j)[T].
+    \end{equation*}
+    By Lemma \ref{lemma_26_1}, 
     \begin{center}
         \begin{tikzcd}
-A^d\oplus A\langle T\rangle \arrow[r, "{((a_i)_{i=0,\cdots,d-n},f)\mapsto f\cdot P+\sum_{i=0}^{d-1}a_iT^i}"] \arrow[d, "\simeq"']                                                                       & A\langle T\rangle \arrow[d, "\simeq"] \\
-(\varprojlim(A/I^j))^d\oplus\varprojlim(A/I^j)\langle T\rangle \arrow[r, "{\substack{((a_i)_{i=0,\cdots,d-n},f)\mapsto f\cdot P+\sum_{i=0}^{d-1}a_iT^i\\\text{bijective by Lemma \ref{lemma_26_1}}}}"'] & \varprojlim(A/I^j)\langle T\rangle   
+A^d\oplus A\langle T\rangle \arrow[r, "{\substack{((a_i)_{i=0,\cdots,d-1},f)\mapsto f\cdot P+\sum_{i=0}^{d-1}a_iT^i\\\:}}"] \arrow[d, "\simeq"']                                                                       & A\langle T\rangle \arrow[d, "\simeq"] \\
+(\varprojlim(A/I^j))^d\oplus\varprojlim(A/I^j)[T] \arrow[r, "{\substack{\:\\\\((a_i)_{i=0,\cdots,d-1},f)\mapsto f\cdot P+\sum_{i=0}^{d-1}a_iT^i\\\text{bijective by Lem. \ref{lemma_26_1}}}}"'] & \varprojlim(A/I^j)[T]
 \end{tikzcd}
     \end{center}
-    where the vertial arrows are homeormophisms, and so is the bottom horizontal arrow by Lemma \ref{lemma_26_1} from which the claim follows as in the proof of the proposition.
+    where the vertial arrows are homeormophisms. At each level of the inverse limit, Lemma \ref{lemma_26_1} says the map is a homeomorphism as this is a bijection between discrete topological spaces. By the fact that taking an inverse limit preserves homeomorphism, the bottom arrow is also a homeomorphism. Under the bijection of the bottom horizontal arrow, we have $\{0\}\oplus A\langle T\rangle\cong (P)A\langle T\rangle$. The left hand side is closed in the product topology, hence $(P)A\langle T\rangle$ is closed.
 \end{proof}
 
 \begin{proposition}[Weierstraß Division]
     \label{proposition_26_1}
-    Let $A$ be a complete Tate ring and $P\in A\langle T\rangle$ be $(A,T)$-distinguished of degree $d$. Then $I = P\cdot A\langle T\rangle$ is closed and $A\langle T\rangle/I$ is a free $A$-module with generators $(1,\cdots,T^{d-1})$. 
+    Let $A$ be a complete Tate ring and $P\in A\langle T\rangle$ be $(A,T)$-distinguished of degree $d$. Then $I \defeq (P)A\langle T\rangle$ is closed and $A\langle T\rangle/I$ is a free $A$-module with generators $(1,\cdots,T^{d-1})$. 
     Moreover, 
     \begin{equation*}
         A^d\ni (a_0,\cdots,a_{d-1})\mapsto \sum_{i=0}^{d-1}a_iT^i\mod{I}
     \end{equation*}
-    is a homermorphism when $A/I$ has the quotient topology.
+    is a homermorphism when $A/I$ is equipped with the quotient topology.
 \end{proposition}
-\begin{proposition}
+\begin{proof}
     Without loss of generality, we assume $P_d=1$. Then $P_i\in A^\circ$ for all $i$, $\lim_{i\to \infty}P_i=0$, and $P_i\in A^\dcirc$ for $i>d$. 
-    There is an open bounded subring $A^\#$ and $N\in\N$ such that $P_i\in A^\#$ for $i>N$. There is an open bounded subrig $A^b\supseteq A^\#$ such that $P_i\in A^b$ for $0\leq i<N$. Then all $P_i\in A^b$. If there is $s\in (A^b)^\circ\cap A^\times$, then Lemma \ref{lemma_26_2} can be applied to $A^b$ and the ideal $s\cdot A^b$. 
+    As $A$ is Tate, there is an open bounded subring $A^\#$ and $N\in\N$ such that $P_i\in A^\#$ for $i>N$. As $\{P_0,\cdots,P_d\}$ is powerbounded, there is an open bounded subring $A^b\supseteq A^\#$ such that $P_i\in A^b$ for $0\leq i<N$. Therefore for all $i\in\Z_{\geq0}$, $P_i\in A^b$. If there is $s\in (A^b)^\circ\cap A^\times$, then Lemma \ref{lemma_26_2} can be applied to $A^b$ and the ideal $(s) A^b$. 
     \par If 
     \begin{equation*}
         \label{proposition_26_1_eq_1}
@@ -3714,8 +3727,8 @@ A^d\oplus A\langle T\rangle \arrow[r, "{((a_i)_{i=0,\cdots,d-n},f)\mapsto f\cdot
        s^j(A^b)^d\oplus sjA^b\langle T\rangle \stackrel{\simeq}{\to}s^jA^b\langle T\rangle
     \end{align*}
     is topological and these form neighborhood basis of $0$ on both sides. Sice $A^d$ is closed in the left hand side and mapped onto $P\cdot A\langle T\rangle,P\cdot A\langle T\rangle$ is closed in the right hand side.
-\end{proposition}
-
+\end{proof}
+%current
 \begin{corollary}[Weierstrass Preparation Lemma]
     Let $A$ be a complete Tate ring.
     \begin{enumerate}[1. ]
@@ -4522,6 +4535,211 @@ We will assume that $\mathbb{K}$ is complete from now on.
     If $\ab{\mathbb{K}^\times}$ is not discrete in $(0,\infty)_\R$ and $\mathbb{K}$ has a dense countable subset then $\mathbb{K}$ is not spherically complete hence Hahn-Banach fials for normed $\mathbb{K}$-vectorspaces.
 \end{remark}
 
+\subsection{Finite Extensions}
+Let $K$ be equipped with a non-discrete absolute value. When it is not complete, then more than one extension of $\ab{\cdot}$ to an algebraic extension of $K$ may exist.
+
+\begin{example}
+    For $K=\Q$, equipped with $\ab{\cdot}_{\Q_p}$, then $L=\Q(\sqrt{-1})$ where $p\equiv 1\mod{4}$ such that there is $\zeta\in\Q_p$ such that $\zeta^2+1=0$. Then the two extensions of $\ab{\cdot}$ to $L$ are 
+    \begin{equation*}
+        \ab{x+iy} = \ab{x\pm\zeta y}.
+    \end{equation*}
+    Since $\Q$ is discrete in $\Q_p$ we can choose $x$ such that $\ab{x-\zeta}_{\Q_p}<1$. Then $\ab{x+i}<1$ for the minus sign while $\ab{x+i}=1$ for plus. 
+\end{example}
+%12/3
+
+\begin{remark}
+    \label{remark_39_0}
+    If $W=\Q\cdot 1\subseteq L$, then $W$ is dense. As $L\stackrel{l\cdot}{\to}L$ is a homeomorphism of $L$ onto itself where $l\in L^\times$< every other one dimensional subspace is also dense. 
+\end{remark}
+
+Due to Remark \ref{remark_39_1}, there are no non-zero continuous $\K$-linear funtionnal on $L$.
+\begin{definition}
+    \label{definition_39_1}
+    Let $V$ and $W$ be $\K$-vectorspaces equipped with seminorms. We then define following things.
+    \begin{enumerate}[1.]
+        \item A linear map $V\stackrel{A}{\to}W$ is called bounded if there is $C\in[0,\infty)_\R$ such that
+        \begin{equation}
+            \label{equation_39_1}
+            \forall v\in V, \norm{Av|W}\leq C\norm{v|V}.
+        \end{equation}
+        In this case, let $\ab{A|\mathcal{L}(V,W)}$ be the infimum of all $C\in[0,\infty)_\R$ for which \eqref{equation_39_1} holds. If no such $C$ exists then we may write $\norm{A|\mathcal{L}(V,W)}$.
+        \item $\mathcal{L}(V,W)$ is the space of bounded linear maps, equipped with the seminorm $\norm{\cdot|\mathcal{L}(V,W)}$.
+        \item In particular, $V^* = \mathcal{L}(V,\K)$ and $\mathcal{L}(V) = \mathcal{L}(V,V)$.
+    \end{enumerate}
+\end{definition}
+
+\begin{remark}
+\label{remark_39_1}
+The set of $C\in[0,\infty)_\R$ satisfying \eqref{equation_39_1} is obviously closed, thus contains its infimum if it is not empty and 
+\begin{equation}
+    \label{equation_39_2}
+    \norm{Av|W}\leq \norm{A|\mathcal{L}(V,W)}\norm{v|V}.
+\end{equation}
+\end{remark}
+
+\begin{proposition}
+    \label{fact_39_1}
+    A linear map between seminormed $\K$-vector spaces is continuous if and only if it is bounded.
+\end{proposition}
+\begin{proof}
+    See the proof of Fact 6.1.11CAVE.
+\end{proof}
+
+\begin{remark}
+    \label{remark_39_1_1}
+Proposition \ref{fact_39_1} fails if $\ab{\cdot}_\K$ is trivial or discrete.
+\end{remark}
+
+\begin{proposition}
+    \label{fact_39_2}
+    For a finite dimensional $\K$-vectorspace $V$, the following conditions are equivalent.
+    \begin{enumerate}[i.]
+        \item For a suitable basis $(b_i)_{i=1}^n$ of $V$, $\left\Vert\sum_{i=1}^n \lambda_ib_i\bigg{\vert}V\right\Vert$ is equivalent to $\max_{1\leq i\leq n}\ab{\lambda_i}$. 
+        \item Every linear functional on $V$ is bounded.
+        \item For $v\in V\backslash\{0\}$, there is $l\in V^*$ such that $l(v)\not=0$.
+        \item For every basis $(b_i)_{i=1}^n$ of $V$, $(b_i)_{i=1}^n$ of $V$, $\left\Vert\sum_{i=1}^n \lambda_ib_i\bigg{\vert}V\right\Vert$ is equivalent to $\max_{1\leq i\leq n}\ab{\lambda_i}$. 
+    \end{enumerate}
+\end{proposition}
+
+\begin{proof}$\:$
+    \par\textbf{i$\Rightarrow$ii.}
+    \par If 
+    \begin{equation*}
+        \max_{1\leq i\leq n}\ab{\lambda_i}\leq C\left\Vert\sum_{i=1}^n\lambda_ib_i\bigg{\vert}V\right\Vert,
+    \end{equation*}
+    then for a linear functional $V\stackrel{l}{\to}V$, we have 
+    \begin{equation*}
+        \left\vert l\left(\sum_{i=1}^n \lambda_ib_i\right)\right\vert\leq\max_{1\leq i\leq n}\ab{\lambda_i}\ab{l(b_i)}\leq L\max_{1\leq i\leq n}\ab{\lambda_i}\leq CL\left\Vert\sum_{i=1}^n \lambda_ib_i\bigg{\vert}V\right\Vert,
+    \end{equation*}
+    where $L=\max_{1\leq i\leq n}\ab{l(b_i)}$. 
+    \par\textbf{ii$\Rightarrow$iii.} Trivial.
+    \par\textbf{iii$\Rightarrow$ii.}
+    \par Otherwise, $d=\dim V^*<n$ and if $(\lambda_i)_{i=1}^d$ is a basis of $V^*$, there is $v\in V$ such that all $\lambda_i(v) = 0$, hence $l(v) = 0$ where $l\in V^*$.
+    \par\textbf{ii$\Rightarrow$iv}
+    \par By \textbf{ii}, (applied to $\sum_{i=1}^n\lambda_ib_i\mapsto \lambda_i$), there is $C$ such that 
+    \begin{equation*}
+        \max_{1\leq i\leq n}\ab{\lambda_i}leq C\left\Vert\sum_{i=1}^n \lambda_iv_i\right\Vert.
+    \end{equation*}
+    On the other hand,
+    \begin{equation*}
+        \left\Vert \sum_{i=1}^n \lambda_ib_i\bigg{\vert}V\right\Vert\leq C\max_{1\leq i\leq n}\ab{\lambda_i}
+    \end{equation*}
+    with $C=\max_{1\leq i\leq n}\norm{b_i|V}$. 
+    \par\textbf{iv$\Rightarrow$i} Trivial.
+\end{proof}
+\begin{proposition}
+    \label{proposition_39_1}
+    If $V$ is an arbitrary normed $\K$-vector space, the following conditions are equivalent.
+    \begin{enumerate}[i.]
+        \item Every finite dimensional subspace of $V$ satisfies the equivalent conditions of Proposition \ref{fact_39_2}.
+        \item Eery finite dimensional subspace of $V$ is closed in $V$.
+    \end{enumerate}
+\end{proposition}
+\begin{proof}
+    We first assume $V$ to be finite dimensional and show that it has the equivalent properties of Proposition \ref{fact_39_2} if and only if every subspace of $V$ is closed. Let $V\stackrel{l}{\to}\K$ be a linear functional. If $l$ is unbounded, then for every $\varepsilon\in(0,\infty)_\R$, there is $v_\varepsilon\in V$ such that $\norm{v_\varepsilon|V}\leq \varepsilon$ but $\ab{l(v_\varepsilon)}\geq 1$. Then if $w\in V$ is arbitrary, 
+    \begin{equation*}
+        w_\varepsilon = w-{\frac {v_\varepsilon l(w)} {l(v_\varepsilon)}}
+    \end{equation*}
+    has $l(w_\varepsilon)$ and $\norm{w-w_\varepsilon}$ at most $\varepsilon\ab{l(w)}$. Thus $\ker(l)$ is dense in $V$, contradicting our assumption. As this holds for $l$ in the algebraic dual, Proposition \ref{fact_39_2}.ii holds. 
+    Then \textbf{i$\Rightarrow$ii} if dimension of $V$ is finite. Also, if all linera functionals on $V$ are continuous, then every codimension $1$ subspace is closed and arbitrary subspaces are intersection of codimension $1$ subspaces.
+    \par For the general case, and the direction \textbf{i$\Rightarrow$ii}, \textbf{i} is obviously inheritted by arbitrary subspace $W\subseteq V$. If dimension of $V$ is finite, the previous conditions show that it satisfies the equivalent conditions of Proposition \ref{fact_39_2}. Conversely, if \textbf{ii} holds, and $W\subseteq V$ is of finite dimensional.
+    $w\in\overline{W}$, the closure of $W$ in $V$. Let $W'=W+\K\cdot w$ then $W'$ is finite dimensional, hence satisfies the condiions of Proposition \ref{fact_39_2} because we assume \textbf{ii}. Thus, $W$ is a closed subspace of $W'$, by what we have shown precisely. But $w$ is an element of the closure of$W$ in $W'$, thus $w\in W'$.
+\end{proof}
+\begin{remark}
+    \label{remark_39_2}
+    Note that every subspace of a finite dimensional vectorspace $V$ satisfying the conditions in Proposition \ref{fact_39_2} also satisfies them.
+\end{remark}
+
+\begin{proposition}
+    \label{fact_39_3}
+    A finite dimensional normed $\K$-vectorspace is weakly Cartesian if and only if equivalent condition of Proposition \ref{fact_39_2} holds (they are inheritted by subspaces).
+    \par Every finite dimensional $\K$-vectorspaces can be equipped with a norm such that it becomes weakly Cartesian.
+\end{proposition}
+
+\begin{proposition}
+\label{fact_39_4}
+If $V$ is finite dimensional then $\norm{\cdot|V}$ is weakly Cartesian and $N$ any seminorm on $V$, then there is $C\in[0,\infty)_\R$ such that $N(v)\leq C\norm{v|V}$ for all $v\in V$.
+\end{proposition}
+
+\begin{proof}
+    It suffices to show this for 
+    \begin{equation}
+        \label{equation_39_3}
+        \left\Vert\sum_{i=1}^n \lambda_ib_i\right\Vert = \max_{1\leq i\leq n}\ab{\lambda_i}.
+    \end{equation}
+    Then $C=\max_{1\leq i\leq n}N(b_i)$ can be taken (or $C=0$ if $n=0$).
+\end{proof}
+
+\begin{proposition}
+    \label{fact_39_5}
+    Let $V$ be a finite dimensional $\K$-vectorspace and $\norm{\cdot|V}$ be weakly Cartesian and $W\subseteq V$ a subspace. Then 
+    \begin{equation*}
+        \norm{v|V/W}=\inf\{\norm{v|V}\sep x=v+W\}
+    \end{equation*}
+    is a weakly cartesian norm on $V/W$.
+\end{proposition}
+\begin{proof}
+    By Proposition \ref{proposition_39_1}.1, $W$ is closed in $V$. All linear functionals on $W$ are bounded for this norm because their composition with $V\to V/W$ is bounded for $\norm{\cdot|V}$. Thus Proposition \ref{fact_39_2}.ii is satisfied.
+\end{proof}
+
+\begin{proposition}
+    \label{proposition_39_2}
+    Let $A$ be a (commutative) finite dimensional $\K$-algebra. 
+    \begin{enumerate}[1.]
+        \item The limit,
+        \begin{equation}
+            \label{equation_39_5}
+            \norm{a|A}_s=\lim_{n\to\infty}\sqrt[n]{\norm{a^n|A}}
+        \end{equation}
+        does not depend on the choice of a weakly Cartesian norm $\norm{\cdot|A}$. This is a power multiplicative seminorm on $A$.
+        \item If $N$ is any other power multiplicative seminorm, then $N(a)\leq \norm{a|A}_s$.
+        \item Every morphism $A\stackrel{f}{\to}B$ between finite dimensional $\K$-algebra is non-expansive with respect to the spectral seminorm.
+        \item We have 
+        \begin{equation}
+            \label{equation_39_6}
+            \left\Vert (a_i)_{i=1}^m\bigg{\vert}\bigoplus_{i=1}^m A_i\right\Vert = \max_{1\leq i\leq n}\norm{a_i|A_i}_s
+        \end{equation}
+        where the multiplication on $\bigoplus_{i=1}^m A_i$ is defined entry-wise (i.e. $(a_i)_{i=1}^m\cdot(b_i)_{i=1}^m = (a_ib_i)_{i=1}^m$).
+        \item If $I\subseteq A$ is any nilpotent ideal, then 
+        \begin{equation}
+            \label{equation_39_7}
+            \norm{a|A}_s=\norm{a\mod{I}|A/I}_s.
+        \end{equation}
+        \item If $\K$ is complete and $\ab{\cdot}$ on $L$ the unique extension to $L$ of $\ab{\cdot}$ (by Proposition 5.1.2), then 
+        \begin{equation*}
+            \forall l\in L, \norm{l|L}_s = \ab{l}.
+        \end{equation*}
+    \end{enumerate}
+\end{proposition}
+\begin{proof} For \textbf{i,ii}, the existence of the limit in \eqref{equation_39_5} is well-known, since $\norm{ab|A}\leq C\norm{a|A}\norm{b|B}$ where ($\norm{\cdot|A}$ is given by \eqref{equation_39_3}, this holds with $C=\max_{1\leq i,j\leq n}\norm{b_ib_j}$ and every weakly Cartesian norm is equivalent to a norm of type \eqref{equation_39_3}). 
+    Also, it is well-known that \eqref{equation_39_5} defines a seminorm. If $N$ is as in $B$ then 
+    \begin{equation*}
+        N(a)\leq \widetilde{C}\norm{a|A}
+    \end{equation*} 
+    by Proposition \ref{fact_39_4}. Hence $N(a^n)\leq\widetilde{C}\norm{a^n}$. HEnce,
+    \begin{equation*}
+        N(a)=\sqrt[n]{N(a^n)}\leq \sqrt[n]{C}\sqrt[n]{\norm{a^n}}\to\norm{a|N}_s
+    \end{equation*}
+    as $n\to\infty$, proving \textbf{2}. APplying this with $N$ defined by \eqref{equation_39_5}, proves that choosing a different weakly Cartesian $\norm{\cdot|A}$ will not change \eqref{equation_39_5}.
+    \par\textbf{3.} Apply \textbf{2} to 
+    \begin{equation*}
+        N(a) = \norm{f(a)|B}_s.
+    \end{equation*}
+    \par\textbf{4.} Trivial using 
+    \begin{equation*}
+        \left\Vert(a_i)_{i=1}^n\bigg{\vert}\bigoplus_{i=1}^n A_i\right\Vert = \max_{1\leq i\leq n}\norm{a_i|A_i}.
+    \end{equation*}
+    \par\textbf{5.} Since $I$ is nilpotent, it is contained in the nullspace of $\ab{\cdot|A}$. Also, $\geq$ in follows applying \textbf{3} to $A\to A/I$. For the opposite inequality, we calculate $\norm{\cdot|A}_s$ using any weakly Cartesian norm $\norm{\cdot|A}$, induces $\norm{\cdot|A/I}$ by applying Proposition \ref{fact_39_5} with $V=A,W=I$ and calculate $norm{\cdot|A/I}_s$ using $\norm{\cdot|A/I}$. Let $n>\norm{a\mod{I}|A}_s$, then there are $j\in \N$ and $\alpha\in A$ such that $a^j-\alpha\in I$ (thus $(a\mod I)^j = \alpha\mod{I}$ and $\norm{\alpha|A}\leq n^j$). Then $\norm{a^j-\alpha|A}_s=0$ as $a^j-\alpha\in I$, hence 
+    \begin{equation*}
+        \norm{a|A}_s=\sqrt[j]{\norm{a^j|A}_s}\leq \sqrt[j]{n^j} = n,
+    \end{equation*}  
+    showing $\leq$ in \eqref{equation_39_7}.
+    \par\textbf{6.} By Proposition 5.1.1, $\ab{\cdot}_L$ is equivalent to any $\K$-norm on $L$, hence weakly Cartesian. Using it in \eqref{equation_39_5} given 
+    \begin{equation*}
+        \norm{l|L}_s = \lim_{j\to\infty}\sqrt[j]{\ab{l^j}} = \ab{l}.
+    \end{equation*}
+\end{proof}
+
 \section{Affinoid $\mathbb{K}$-Algebra and Their Tate Spectrum}
 \subsection{Basic Properties of Affinoid $\mathbb{K}$-Algebras}
 Let $\mathbb{K}$ be a complete field with respect to a non-discrete ultrametric absolute value $\ab{\cdot}$. The extension o $\ab{\cdot}$ to any algebraic field extensio nof $K$ will also be denoted by $\ab{\cdot}$.
@@ -4888,6 +5106,975 @@ Obviously this is $\mathbb{K}\langle X_1,\cdots,X_n\rangle$ as a nat ring.
     \end{equation*}
 \end{proof}
 
+%11/9
+
+\begin{corollary}%[of Proposition 6.1.2 or Proposition 4.2.2]
+    For $A\cong \T_n/I$ where $I$ is an ideal, if $A$ is equipped with the quotient topology (i.e., defined by the residue norm ?), then $\Spa(A,A^+)$ is a sheaf.
+\end{corollary}
+
+\begin{proposition}
+    \label{proposition_32_4}
+    $\:$
+    \begin{enumerate}[1.]
+        \item Let $I\subsetneq \T_n$ be a proper ideal and $A=\T_n/I$. Then there is a morphism $\T_d\to\T_n$ which is an isomorphic embedding such that $\T_d\to\T_n\to A$ is injective and $A$ is finite over $\T_d$.
+        \item If $A\not=\{0\}$ is an affinoid $\K$-algebra, then there are $d\in\N$ and a subalgebra $B\subseteq A$ isomorphic to $\T_d$ such that $A$ is finite over $A$. For any given residue norm on $A$, the isomorphism $\T_d\to B$ can be chosen to be non-expansive for suitable $B$.
+    \end{enumerate}
+\end{proposition}
+
+\begin{proof}$\:$
+    \par\textbf{1}. Consider isomorphic embedding $\varphi:\T_d\to\T_n$ such that $A$ is finite over the image $B$ of $\varphi(\T_d)$ in $A$. Such $d$ and $\varphi$ exists, for example, we can take $d=n,\varphi=\id_{\T_n}$. Assume that $d$ is minimal. Then our claim holds provided that $\varphi:\T_d\to\T_n\to A$ is indeed injective. 
+    \par Assume that $P\in\T_d\backslash\{0\}$ is such that the image of $P$ in $A$ vanishes. By Lemma \ref{lemma_29_1}, without loss of generality, $P$ is $(\T_d,X_d)$-distinguished. Then $\T_d/(P)\T_d$ is finite over $\T_{d-1}$ and hence $A$ is finite over the image of $\varphi:\T_d\to\T_n\to A$ contradicting to the minimality of $d$. 
+    \par\textbf{2}. Apply \textbf{1} to $I$, for the residual norm given by (2).
+\end{proof}
+
+\begin{remark}
+    Both assumptions can be viewed as rigid analytic version of the classical Noether normalization theorem.
+\end{remark}
+
+\begin{definition}
+    \label{definition_32_5}
+    For an affinoid $\K$-algebra $A$, let $\Sp A$ be the set of maximal ideals of $A$. For $a\in A$ and $x = \m\in\Sp A$, let 
+    \begin{equation*}
+        a(x)\defeq (a\mod{\m})\in k(x) = k(\m).
+    \end{equation*}
+\end{definition}
+
+\begin{remark}
+    The absoltue value $\ab{\cdot}$ on $\K$ extends uniqluely to $k(x)$ as $k(x)/\K$ being finite by Proposition \ref{proposition_30_1}. This allows us to define $\ab{a(x)}$.
+\end{remark}
+
+\begin{proposition}
+    \label{fact_32_12}
+    For any morphism $f:B\to A$ of affinoid $\K$-algebras, the image $\Sp A$ under $\Spec f$ in $\Spec B$ is contained in $\Sp B$. We denote the resulting map $\Sp f:\Sp A\to\Sp B$.
+\end{proposition}
+
+\begin{proof}
+    Let $\m$ be a maximal ideal of $A$ and $\mathfrak{n}=\m^c\subseteq B$. Then $\mathfrak{n}$ is prime and $\K\subseteq B/\mathfrak{n} \subseteq A/\m$ where $A/\m$ is a finite extension of $\K$. By the fundamental theorem of Galois theory, $B/\mathfrak{n}$ is a field and hence $\mathfrak{n}$ is maximal as intermediate ring of an algebraic extension is a field.
+\end{proof}
+
+\begin{example}
+    \label{example_32_1}
+    \begin{equation*}
+        \Sp\T_d =\{x\in\overline{\K}^n\sep \ab{x}\leq 1\}/\Aut(\overline{\K}/\K).
+    \end{equation*}
+    The bijection is made as one direction by ? an embedding $k(\m)\to\overline{\K}$. 
+    The other direction is due to $\m=\ker(\T_n\stackrel{a\mapsto a(x)}{\to}\overline{\K})$.
+\end{example}
+
+\begin{definition}
+    \label{definition_32_6}
+    For $k=\K^\circ/\K^\dcirc$, and define $\Sp\T_n\to\MaxSpec k[X_1,\cdots,X_n]$ by sending $x\in\Sp\T_n$ to the $\Aut(\overline{\K}/\K)$-orbit of $(x_i)_{i=1}^n\in(\K^\circ)^n$ to 
+    \begin{equation*}
+        \{f\in k[X_1,\cdots,X_n]\sep f(\overline{x_1},\cdots,\overline{x_n})=0\},
+    \end{equation*}
+    where $\overline{x_i} = x_i\mod{\overline{\K^\dcirc}}$. This bijection is made such that for all $f\in\T_n^\circ$, we have $\ab{f(x)}<1$ if and only if $\overline{f}(\overline{x_1},\cdots,\overline{x_n})=0$ in $\overline{k}$ where $\overline{f}= f\mod{\T_n^\dcirc}$.
+\end{definition}
+
+\begin{proposition}
+    \label{fact_32_13}
+    Let $x\in\T_n$, then there is a Zariski dense open subset $U\subseteq\MaxSpec k[X_1,\cdots,X_n]$ such that $\ab{f(x)} = \norm{f|\T_n}$ if and only if $f(x)\in U$ while $\ab{f(x)}<\norm{f|\T_n}$.
+\end{proposition}
+\begin{proof}
+    The inequality, $\ab{f(x)}\leq \norm{f|\T_n}$ (which has also has been made in Example \ref{example_32_1}) is clear. For the other assertion, without loss of generality, $\norm{f|\T_n}=1$ under the ? follows from the remarks made in Definition \ref{definition_32_6}.
+\end{proof}
+
+\begin{lemma}
+    \label{lemma_32_2}
+    Let $A$ be a affinoid $\K$-algebra which is a domain, and let $B\subseteq A$ be an affinoid ? algebra which is a UFD.Assume also that $A/B$ is finite. Then there $D=D_{A/B}\in\N$ such that for every $a\in A$, there is a polynomial $P=P_a\in B[T]$ of degree at most $D$ with leading term $1$ and such that $P(a) = 0$. Furthermore, this satisfies the following 
+    \begin{enumerate}
+        \item For all $\m\in\Sp B$, and every irreducible factor $Q$ of $P\mod{\m[T]}\in A/\m[T]$, there are $x\in\Sp A$ where image in $\Sp B$ equals $\m$, and a homomorphism,
+        \begin{equation*}
+            k(\m)[T]/(Q) = (B/\m)/(Q)\to k(x),
+        \end{equation*}
+        sending $T$ to $a(x)$.
+    \end{enumerate}
+\end{lemma}
+\begin{proof}
+    Let $L$ be the field of quotient by $B$. Since $a$ is integral over $B$, there is $P\in B[T]$ with leading term $1$ and such that $P(a)= 0$. In the UFD $B[T]$, one can decompose $P$ into prime elements $P=\prod_{i=1}^m P_i$ where $P_i\in B[T]$, ? and irreducible in $L[T]$. 
+    Replacing $P$ by $P_1$ such that $P_1(a)$ (this exists as $A$ was assume to be a domain), we may assume that $P$ is a prime element of $B[T]$ and of $L[T]$. Obviously this is the unique (upto multiplication by units) prime elements of $B[T]$ such that $P(a) = 0$, since every prime element must be multiplicatively equivalent to $\mathrm{Min}_{a/L}$ in $L[T]$. In particular, $P\leq D$, the degree of the field of quotient of $A$ as an extension of $L$. It remains to show (3), for this let $\p\subseteq B[T]$ the kernel and $C_1\subseteq A$ the image of the homomorphism $B[T]\stackrel{Q\mapsto Q(a)}{\to}A$. Note that $\p$ is a prime ideal as $A$ is a domain. If $R\in \p\backslash\{0\}$, then one of the factors $R_i$ of the prime factor decomposition $R=\prod_{i=1}^n R_i$ in $B[T]$ must be in $\p$. Hence $R_1(a) = 0$. hence $R_1$ is multiplicatively equivalent to $P$ by what was observed before. Then $R\in P\cdot B[T]$ and $\p= P\cdot B[T]$. If $Q$ is as in (2) and $\widetilde{Q}\in B[T]$ an ? image of $Q$ under $B[T]\to (B/\m)[T]$ with leading coefficient $1$., the ideal $\mathfrak{n}$ of $C$ generated by $\m$ and $\widetilde{Q}$ is maximal as $C/\mathfrak{n}=((B/\m)[T])/Q$ is a field. By well-know fact from commutative algebra (the Krull-Cohen-Seidenberg) ? on the left ? in one of the ?  ? ? ), $A/C$ being finite ($A/B$ is already finite) implies the existence of $x\in \Sp A$ such that $x\cap C=\mathfrak{n}$. Then together with the embedding, $k(\m)/Q\cong C/\mathfrak{n}\to k(x)$ satisfied what was claimed in (3).
+\end{proof}
+
+\begin{definition}
+    \label{definition_32_7}
+    For an affinoid $\K$-algebra $A$ and $a\in A$, 
+    \begin{equation*}
+        \norm{a|A}_{\max} \defeq\sup\{\ab{a(x)}\sep x\in\Sp A\},
+    \end{equation*}
+    where $\norm{0|A}=0$ when $A=\{0\}$.
+\end{definition}
+
+\begin{remark}
+    Let $\norm{\cdot|A}$ be a residue norm on $A$ defined by $f:\T_n\to A$.
+    Then for $x\in \Sp A$, 
+    \begin{equation*}
+        \forall t\in \ab{(f(t))(x)}=\ab{t(x)}\leq\norm{t|\T_n}.
+    \end{equation*}
+    Hence $\ab{a(x)}\leq\norm{t|\T_n}$ when $a=f(t)$. Since $\norm{a|A}$ was defined as the infimum of all such $\norm{t|\T_n}$, it is also clear from the definition that $\norm{a|A}_{\max}$ is power multiplicative,
+    \begin{equation*}
+        \norm{a^j|A}_{\max} = \norm{a|A}_{\max}^j,
+    \end{equation*}
+    same for $(A=\{0\}$ and $j=0$). Since $\norm{a|A}_s = \lim_{j\to\infty}\sqrt[j]{\norm{a^j|A}}$, we also obtain 
+    \begin{equation*}
+        \norm{a|A}_{\max}\leq \norm{a|A}_s.
+    \end{equation*}
+    We will see that equality holds here, and the proof will also shows that when $A\not=\{0\}$, the representation in Definition \ref{definition_32_7} is in fact a maximum. Since $\norm{a|A}_{\max}$ does not depend on a choice of a representation (2) of $A$ (which was only used to show the finiteness of the $\sup$) this also shows that $\norm{a|A}_s$ likewise does not depend on the choise of a residual norm $\norm{\cdot|A}$.
+\end{remark}
+
+%11/12
+
+\begin{lemma}
+    \label{lemma_33_2}
+    Let $A$ be an integral domain, $B\subseteq A$ be a subring which is a UFD and $A$ is integral over $B$. For an element $a\in A$, there is a unique monic polynomial $P_a\in B[T]$ such that $P_a(a) = 0$ and $P_a$ is prime element of $B[T]$. Moreover, set $\p=\ker(\ev_a:B[T]\to A)$, then it is a prime ideal generated by $P_a$ in $B[T]$ and the degree of $P_a$ is bounded by $[\mathrm{Frac}(A),\mathrm{Frac}(B)]$. 
+\end{lemma}
+
+\begin{proposition}
+    \label{fact_33_14}
+    In the setting of Lemma \ref{lemma_33_2}, write 
+    \begin{equation*}
+        P_a(T) = \sum_{i=0}^d p_iT^i.
+    \end{equation*}
+    Then for $b\in B\backslash\{0\}$, we have 
+    \begin{equation*}
+        P_{ab}(T)=\sum_{i=0}^d b^{d-i}p_iT^i.
+    \end{equation*}
+\end{proposition}
+
+\begin{lemma}
+    \label{lemma_33_3}
+    In the setting of Lemma \ref{lemma_33_2}, let us impose additional conditions that $A,B$ are both affnoid $\K$-algebra such that $B$ is a sub-$\K$-algebra of $A$. Then for any $a\in A$, $P_a$ has the following property.
+    \begin{quote}
+        For $\m\in\Sp B$ and $Q\in k(\m)[T]$ is an irreducible factor of $P_a\mod{\m}$, there is $x\in \Sp A$ whose image in $\Sp B$ is $\m$ (i.e., $x\cap B=\m$) and a homomorphism $(B/\m)[T]/Q(B/\m)[T] \to k(x)$ of $\K$-algebra sending $T\mod{Q}$ to $a(x)$.
+    \end{quote}
+\end{lemma}
+
+\begin{lemma}
+    \label{lemma_33_4}
+    Let $B\to A$ be a morphism of affnoid $\K$-algebra such that $A$ is fintiely generated as a $B$-module. Then there is a natural number $D=D_{A/B}$ such that for every $a\in A$, there is a monic polynomial $P_a\in B[T]$ of degree $d\leq D$ such that $P_a(a) = 0$. We write 
+    \begin{equation*}
+        P_a(T) \defeq \sum_{i=0}^d p_iT^i
+    \end{equation*}
+    such that for each $i=0,\cdots,d$, 
+    \begin{equation*}
+        \norm{p_i|B}_{\max}\leq \norm{a|A}^{d-i}_{\max}.
+        \label{lemma_33_4_inequality}
+    \end{equation*}
+\end{lemma}
+
+\begin{remark}
+    \label{remark_33_2}
+    If $B_1\subseteq B$ is an affinoid subalgebra of $B$ such that all $i=0,\cdots,d$, we have $p_i\in B_1$ and 
+    \begin{equation*}
+        \norm{p_i|B}_{\max}\leq \norm{p_1|B_1}_{\max}.
+    \end{equation*}
+    Thus in the proof of Lemma \ref{lemma_33_4}, it is without loss of generality possible to replace $B$ by $B_1$.
+    \par The inequality in Lemma \ref{lemma_33_4} should be compared with one in Lemma 5.11.
+    \par Obviously the set of monic polynomials $P\in B[T]$ such that the inequality in Lemma \ref{lemma_33_4} holds is multiplicatively closed.
+\end{remark}
+
+\begin{proof}[Proof of Lemma \ref{lemma_33_4}]
+    Assume in addition that $A$ is a domain. Applying Proposition \ref{proposition_32_4}.1 to $\T_n\to B\to A$, a sub-$\K$-algebra of $\T_n$ isometrically isomorphic to $\T_d$ and injectively mapping to $A$. There is an affinoid subalgebra $B_1\subseteq B$ isomorphic to $\T_d$ (hence a UFD) and such that $B_1\to A$ is injective. Then the assertion follows from Lemma \ref{lemma_33_3} with $P_a$ from Lemma \ref{lemma_33_2}.
+    \par Let $\m\in\Sp B$. By Lemma 5.11, there is a zero $\zeta$ of $P_a\mod{\m}$ in the algebraic closure of $B/\m$ such that 
+    \begin{equation*}
+        \ab{\zeta}=\max\left\{\sqrt[d-i]{\ab{p_i(x)}}\right\}.
+    \end{equation*}
+    Applying Lemma \ref{lemma_33_3} with $Q = \mathrm{Min}_{\zeta/(B/\m)}$, we see that there is $x\in\Sp A$ such that $x\cap B=\m$ and $\ab{a(x)}=\ab{\zeta}$. Thus $\ab{\zeta}$ is bounded by $\norm{a|A}$. Hence Inequality \eqref{lemma_33_4_inequality} holds. Set $D_{A/B}=[\mathrm{Frac}(A):\mathrm{Frac}(B)]$ in this case.
+    \par Let $A$ be reduced and $\p_1,\cdots,\p_m$ be the minimal prime ideals of $A$ and $A_i=A/\p_i$. Then $\bigcap_{i=1}^m\p_i=\{0\}$ by the reducedness of $A$. 
+    By appying the first part to the morphism $B\to A_i$, we find $p_i\in B[T]$ a monic polynomial with $P_i(a)\in\p_i$ and such that Inequality \eqref{lemma_33_4_inequality} holds. By the first part of Remark \ref{remark_33_2}, $P=\prod_{i=1}^m P_i$ also satisfies Inequality \eqref{lemma_33_4_inequality} and $P_i(a)\in\bigcap_{i=1}^m\p_i=\{0\}$. Take 
+    \begin{equation*}
+        D_{A/B}\defeq\max_{1\leq i\leq m}D_{A_i/B}.
+    \end{equation*}
+    \par In the general case, we apply the second step to $B\to (A/\mathfrak{N}(A))$. As $A$ is Noetherian, $\mathfrak{N}(A)$ is finitely generated hence there is $n\in\N$ such that $(\mathfrak{N}(A))^n=\{0\}$. By the second part, there is $P_1\in B[T]$ such that $\deg P_1\leq D_{(A/\mathfrak{N}(A))/B}$ and $P_1(a\mod{\mathfrak{N}(A)})=0$ in $A/\mathfrak{N}(A)$. Hence $P_1(a)\in\mathfrak{N}(A)$ and $P_1$ satisfies Inequality \ref{lemma_33_4_inequality}. Then $P=P_1^n$ also satisfies Inequality \eqref{lemma_33_4_inequality} and $P_1(a)=0$. Hence we take $D_{A/B}\defeq nD_{(A/\mathfrak{N}(A))/B}$.
+\end{proof}
+
+\begin{proposition}
+    \label{proposition_33_5}
+    Let $A$ be an affinoid $\K$-algebra and $\norm{\cdot|A}$ be any residual norm on it . Then there is a positive integer $D$ such that 
+    \begin{equation*}
+        \forall l\in\N, l\geq D\Rightarrow \norm{a^l|A}\leq \norm{a|A}^D\cdot\norm{a|A}^{l-D}_{\max}.
+    \end{equation*}
+    In particular, we have
+    \begin{equation}
+        \label{proposition_33_5_eq_1}
+        \norm{a|A}_S = \norm{a|A}
+    \end{equation}
+    and these belong to $\left\{\sqrt[p]{\ab{x}}\:\bigg{\vert}\:x\in\K\right\}$. If $A\not=\{0\}$, the supremum 
+    \begin{equation*}
+        \norm{a|A}_{\max} = \sup\{\ab{a(x)}\sep x\in\Sp A\}
+    \end{equation*}
+    is actually maximum. In particular $\norm{a|A}_S$ does not depend on the choice of the residual norm $\norm{\cdot|A}$.
+\end{proposition}
+
+\begin{remark}
+    For $\mathbb{L}/\mathbb{K}$ where $\mathbb{L}$ is complete and $\mathbb{L}/\K$ is finite, we have 
+    \begin{equation*}
+        \forall x\in \mathbb{L}, \ab{x}^{[\mathbb{L}:\mathbb{K}]} = \ab{N_{\mathbb{L}/\mathbb{K}}(x)}\in\ab{\K}.
+    \end{equation*}
+    Furthermore, if $\K\subseteq\mathbb{L}\subseteq\mathbb{M}$ is normal, then $\mathrm{Gal}(\mathbb{M}/\K)$ transitively acts as the conjugation of $x$, which then all have absolute value $\ab{x}$. But $N_{\mathbb{L}/\mathbb{K}}$ is a product of $[\mathbb{L}:\K]$-such conjugate.
+\end{remark}
+
+\begin{remark}
+    \label{remark_33_3}
+    This may have been said before. Obviously, $\ab{a(x)}\leq \norm{a|A}$ thus $\norm{a|A}_{\max}\leq \norm{a|A}$ and since 
+    \begin{equation*}
+        \norm{a^j|A}_{\max}=\norm{a|A}_{\max}^j
+    \end{equation*}
+    we have 
+    \begin{equation*}
+        \norm{a|A}_{\max}\leq \norm{a|A}_S.
+    \end{equation*}
+\end{remark}
+
+\begin{proof}[Proof of Proposition \ref{proposition_33_5}]
+    \par By Remark \ref{remark_33_3}, only the inequality $\norm{a|A}_S\leq \norm{a|A}_{\max}$ has to be shown to obtain the statement. This easily follows from Equation \eqref{proposition_33_5_eq_1}. Explicitly,
+    \begin{equation*}
+        \norm{a|A}_S=\lim_{j\to\infty}\sqrt[j]{\norm{a^j|A}}\leq \lim_{j\to\infty}\sqrt[j]{\norm{a|A}}^{{\frac D {j-D}}}\sqrt[j]{\norm{a^j|A}_{\max}}^{{\frac {j-D} j}}=\norm{a|A}_{\max}.
+    \end{equation*}
+    \par Thus it is sufficient to show for suitable $D\in\N$ and all $a\in A\backslash\{0\}$ that Equality \eqref{proposition_33_5_eq_1} holds and the maximum 
+    \begin{equation*}
+        \max\{\ab{a(x)}\sep x\in\Sp A\}
+    \end{equation*}
+    exists which lies in 
+    \begin{equation*}
+        \left\{\sqrt[p]{\ab{x}}\sep x\in \Sp A\right\}.
+    \end{equation*}
+    If $A=\T_n$, both asertions hold with $D=1$, by Proposition \ref{fact_29_1} and Proposition \ref{fact_32_13}. For general $A$, by Proposition \ref{proposition_32_4}, there is an affinoid subalgebra $B\subseteq A$ isomorphic to some $\T_n$, which then satisfies the first assertion of the sufficient condtition with $D=0$ and the second with $D=1$. Note that in this $\T_n\stackrel{\iota}{\to}A$ can be assume to be non-expansive. Thus if we define $\norm{\cdot|B}$ by 
+    \begin{equation*}
+        \norm{\iota(t)|B} = \norm{t|\T_n}.
+    \end{equation*}
+    Then this is a residula norm and $\norm{b|A}\leq \norm{b|B}$ by the non-expansiveness of $\iota$. By applying Equality \ref{proposition_33_5_eq_1} to $B$ with $D=0$ and $l=1$, 
+    \begin{equation}
+        \norm{b|A}\leq\norm{b|B}_{\max}.
+        \label{proposition_33_5_equation_a}
+    \end{equation}
+    For $a\in A$, let $P=P_a$ be as in Lemma \ref{lemma_33_4}, $P=\sum_{i=0}^d p_iT^i$. By induction on $l$, using tht $P_a(a)=0$ we see 
+    \begin{equation*}
+        a^l = \sum_{i=0}^{d-1}R_{d,l,k}(p_0,\cdots,p_{d-1})a^k,
+    \end{equation*}
+    with polynomials $R_{d,l,k}\in\Z[X_0,\cdots,X_{d-1}]$ which are independent of $a$ and satisfying 
+    \begin{equation*}
+        \deg_wR_{d,l,k}=\max_{\substack{d\in\N^d\\ r_{d,l,k}\not=0}}w(X_0)\alpha_0+\cdots+w(X_{d-1})\alpha_{d-1}=l-k
+    \end{equation*}
+    with weight given by 
+    \begin{equation*}
+        w(X_i) = d-i.
+    \end{equation*}
+    With 
+    \begin{equation}
+        M=\left\{\sqrt[d-k]{\ab{p_k}}\:\bigg{\vert}\: 0\leq k<d\right\}
+    \end{equation}
+    this implies 
+    \begin{equation*}
+        \label{proposition_33_5_equation_b}
+        \norm{R_{d,k,l}|B}_{\max}\leq M^{l-k}.
+    \end{equation*}
+    \eqref{proposition_33_5_equation_a} and \eqref{proposition_33_5_equation_b} then implies 
+    \begin{equation}
+        \label{proposition_33_5_equation_c}
+        \norm{a^l|A}\leq\max_{0\leq k<d}\norm{a^k|A}M^{l-k}.
+    \end{equation}
+    By Inequality \eqref{lemma_33_4_inequality}, $M\leq\norm{a|A}_{\max}$ which by Remark \ref{remark_33_3}, this is at most $\norm{a|A}$. Thus 
+    \begin{equation*}
+        \norm{a^l|A}\leq\max_{0\leq k<d}\norm{a|A}^kM^{l-k}\leq\norm{a|A}^l\norm{a}_{\max}^{l-D}
+    \end{equation*}
+    hence Equality \ref{proposition_33_5_eq_1} follows. 
+    \par For the second assertion, we may assume $A$ to be a domain (apply the case to $A/\p$ where $\p$ running over the minimal prime ideals). In this case, Lemma \ref{lemma_33_2} and Lemma \ref{lemma_33_3} can be applied to $A/B$. Let $D$ be as in Lemma \ref{lemma_33_2}. There are $\m\in\Sp B$ and $i\in\{0,\cdots,d-1\}$ such that 
+    \begin{equation*}
+        \sqrt[d-i]{\ab{p_i(\m)}}=\max_{0\leq j<d}\sqrt[d-j]{\norm{p_j|B}_{\max}}=\vcentcolon M.
+    \end{equation*}
+    Then $M^{D!}\in\ab{\K^\times}$. By Lemma 5.11, $P\mod{\m}$ has a zero $\alpha$ in the algebraic closure of $B/\m$ such that $\ab{\alpha}=M$. Thus all zeros of $Q=\mathrm{Min}_{\alpha/(B/\m)}$ have absoluve value $M$. By Lemma \ref{lemma_33_3}, there is $x\in \Sp A$ such that $\ab{a(x)}=M$. On the other hand, \eqref{proposition_33_5_equation_c} holds for this $M$ and shows 
+    \begin{equation}
+        \norm{a|A}_{\max}.
+    \end{equation}
+    hence $\ab{a(x)}=\norm{a|A}_{\max}=M$ and $M^{D!}\in\ab{\K^\times}$ as needed.
+\end{proof}
+\begin{corollary}
+    \label{corollary_34_1}
+    If $A$ is given a topology using any residual norm, then 
+    \begin{equation*}
+        A^\circ =\{a\in A\sep \norm{a|A}_{\max}\leq 1\}, A^\dcirc =\{a\in A\sep \norm{a|A}_{\max}<1\}.
+    \end{equation*}
+\end{corollary}
+\begin{proof}
+    If $\norm{a|A}_{\max}<1$ or respectively $\leq 1$, then the right hand side of Inequality \eqref{proposition_33_5_eq_1} tends to $0$ (respectively sharp bounded) as $l\to\infty$. Hence $a\in A^\dcirc$ (respectively, $a\in A^\circ$) and we have the inclusions $\subseteq$ in both cases.
+    \par Conversely if $a\in A^\dcirc$, then by the continuity of $A\stackrel{b\mapsto b(x)}{\to}A/x$, we have $a(x)\in (A/x)^\dcirc$ for all $x\in \Sp A$. Hence $\ab{a(x)}<1$ and since the maximum $\norm{a|A}_{\max}$ is actually realized at some $x\in \Sp A$, we have the inclusion of the other direction in the topologically nilpontent case. 
+    \par If $a\in A^\circ$, then $\ab{a(x)}^j=\ab{a^j(x)}\leq \norm{a^j|A}$ sharp bounded as $j\to 0$. Thus $\ab{a(x)}\leq1$ and $\norm{a|A}_{\max}\leq 1$ and the other direction is also shown in this case. 
+    \par The case when $A=\{0\}$ is trivial.
+\end{proof}
+
+\begin{lemma}
+    \label{lemma_34_5}
+    A morphism $f:\T_n\to A$ is uniqluely determined by its restriction in $\K[X_1,\cdots,X_n]$.
+\end{lemma}
+\begin{proof}
+    If $\dim A<\infty$, then $f$ is continuous by \ref{fact_31_10} and the claim follows from the density of $\K[X_1,\cdots,X_n]$ in $\T_n$. In the general case, let $\varphi,f:\T_n\to A$ be two morphisms. Then for all $\m\in\Sp A$, the previously shown fact can be applied to the composition. 
+    \begin{equation*}
+        \T_n\rightrightarrows A\to A/\m^l
+    \end{equation*}
+    and shows that 
+    \begin{equation*}
+        \forall t\in\T_n, f(t)-\varphi(t) \in\m^l A.
+    \end{equation*}
+    By Krull's intersection theorem, 
+    \begin{equation*}
+        \bigcap_{l=0}^\infty \m_R^l = \{0\}
+    \end{equation*}
+    for ay Noetherian local ring $R$ with maximal ideal $\m$. Applying this to $A_\m$, $f(t)$ and $\varphi(t)$ have the same image in $A_\m$. Since this holds for all $\m\in\Sp A$, we obtain $f(t) = \varphi(t)$. 
+\end{proof}
+\begin{proposition}
+    \label{proposition_34_6}
+    Two residual norms on any affinoid $\K$-algebra are equivalent. Therefore, they define the same topology. With these topologies on $A,B$, any morphism $\beta:A\to B$ of $\K$algebras is continuous.
+\end{proposition}
+\begin{proof}
+    Let $A,B$ be affinoid algebras and $\beta:A\to B$ be any morphism of $\K$-algebras. We show the ontinuity of $\beta$ for residual norm defined by surjective morphisms 
+    \begin{equation*}
+        p:\T_n\to A,q:\T_n\to B.
+    \end{equation*}
+    Then the first claim follows by applying this to $\beta=\id_A$ and $A=B$ and the second claim also follows. For $1\leq i\leq m$, let $a_i=p(X_i)$ and $b_i=\beta(a_i)$. By Fact 3.1.5 applied to $p:\T_n\to A$, and since $A$ is Tate, and $X_i\in\T_n^\circ$, $a_i\in A^\circ$ hence $\norm{a_i|A}_{\max}\leq 1$ and $\norm{b_i|B}\leq 1$ as 
+    \begin{equation*}
+        \forall y\in\Sp B, \ab{b_i(y)}=\ab{a_i(\Sp\beta)(y)}.
+    \end{equation*}
+    Therefore $b_i\in B^\circ$. By Proposition 3.4.3, there is a unique continuous morphism $\gamma:\T_n\to B$ such that $\gamma(X_i)=b_i$. 
+    By Lemma \ref{lemma_34_5}, $\beta = q\gamma$. BY the continuity of $\gamma$, there is $C\in[0,\infty)$ such that 
+    \begin{equation*}
+        \norm{\gamma(t)|B}\leq C|norm{t|\T_n}.
+    \end{equation*}
+    By definition of $\norm{\cdot|A}$ via $p$, we have 
+    \begin{equation*}
+        \forall a\in A, \ab{\beta(a)}\leq C\norm{a|A}.
+    \end{equation*}
+\end{proof}
+\begin{corollary}
+    \label{fact_34_15}
+    Any ideal in an affinoid algebra is closed. 
+\end{corollary}
+\begin{proof}
+    Follows from Proposition 2.
+\end{proof}
+\begin{proposition}
+    \label{proposition_34_7}
+    Every finite algebra $B$ over an affinoid $\K$-algebra $A$ is affinoid.
+\end{proposition}
+\begin{proof}
+    Suppose $(b_i)_{i=1}^m$ generates $B$ as an $A$-module. Use this to topologize $B$ giving $B$ a complete $\K$-algebra structure to it. If $\varepsilon\in\K^\times$ has $\ab{\varepsilon}$ small enough, for all $i=1,\cdots,m$, $\varepsilon b_i\in B^\circ$ hence if $p:\T_n\to A$, $p(X_i)=a_i$, we have a unique $q:\T_{n+m}\to B$ such that
+    \begin{equation*}
+        q(X_i) = \begin{cases}
+            a_i,\quad (1\leq i\leq n),\\
+            \varepsilon b_{i-n},\quad(n<i\leq n+m).
+        \end{cases}
+    \end{equation*}
+    This $q$ is surjective as the image of $A$ in $B$ as well as all $b_I$ are in its image.
+\end{proof}
+\begin{proposition}
+    \label{proposition_34_8}
+    Let $f:A\to B$ be a morphism of afinoid $\K$-algebra such that $B$ is finite over $A$. Then $B^\circ$ is integral over $A^\circ$.
+\end{proposition}
+\begin{proof}
+    Let $b\in B^\circ$ and consider the polynomial $P=P_b$ from Lemma \ref{lemma_33_4}. We have 
+    \begin{equation*}
+        \norm{p_i|A}_{\max}\leq 1
+    \end{equation*}
+    by Inequality \eqref{lemma_33_4_inequality}, since $\norm{b|B}_{\max}\leq 1$ by Corollary \ref{corollary_34_1}. Then all $p_i\in A^\circ$. Therefore $P\in A^\circ[T]$ hence $b$ is integral over $A^\circ$. 
+\end{proof}
+\begin{remark}
+    \label{remark_34_1}
+    $B^\circ$ fails to be finite over $A$ when $A=\K$ and $B=\mathbb{L}$, a finite field extension of $\K$. This does not happen over stable fields like $\Q_p,\C_p$, when Proposition \ref{proposition_34_8} holds with finite instead of integral.
+\end{remark}
+\begin{definition}
+    \label{definition_34_8}
+    We set $\widetilde{A}\defeq A^\circ/A^\dcirc$, for affinoid $\K$-algebra $A$.
+\end{definition}
+\begin{corollary}
+    \label{corollary_34_2}
+    In the situation of Proposition \ref{proposition_34_8}, $\widetilde{B}$ is integral over $\widetilde{A}$. 
+\end{corollary}
+\begin{remark}
+    \label{remark_34_4}
+    It holds under the assumptions of Proposition \ref{proposition_34_8} that $\widetilde{B}$ is finite over $\widetilde{A}$ due to Propostiion \ref{proposition_33_5}.
+\end{remark}
+\begin{corollary}
+    \label{corollary_34_3}
+    Let $A$ be an affinoid $\K$-algebra of Krull dimension $d$.
+    \begin{enumerate}[1.]
+        \item There is injective morphism of $k$-algebras ($k=\K^\circ/\K^\dcirc$) 
+        \begin{equation}
+            \iota:k[X_1,\cdots,X_d]\hookrightarrow\widetilde{A},\label{formula_34_7}
+        \end{equation}
+        such that $\widetilde{A}$ is integral over $k[X_1,\cdots,X_n]$.
+        \item In particular, for any $\p\in\Spec\widetilde{A}$,
+        \begin{equation}
+            \mathrm{trdeg}(k(\p)/k)\leq d\label{formula_34_8}.
+        \end{equation}
+        and there is always some $\p\in\Spec\widetilde{A}$ such that equality holds in Equation \eqref{formula_34_8} and this will be minimal prime ideal of $\widetilde{A}$.
+        \item If $A$ is a domain, then for every minimal prime ideal, we have the equality in Equation \eqref{formula_34_8}, and for every morphisms Equation \eqref{formula_34_7} and every morphism such that $\widetilde{A}$ is integral over its image and every minimal prime ideal of $\widetilde{A}$, $\iota^{-1}(\p)=\{0\}$.
+    \end{enumerate}
+\end{corollary}
+\begin{proof}$\:$
+    \par\textbf{1.} Choose $\T_d\to A$ as in Proposition \ref{proposition_32_4}. Then $\widetilde{A}$ is integral over $\widetilde{\T}_n=k[X_1,\cdots,X_d]$ as claimed. Also the morphisms $\widetilde{\T_n}_d\to\widetilde{A}$ will be injective as $\T_d\to A$ can be chosen to be an isometry.
+\end{proof}
+\begin{remark}
+    Due to Remark \ref{remark_34_4}, it turns out $\widetilde{A}/k[X_1,\cdots,X_n]$ is finite in the situation of Corollary \ref{corollary_34_3}.1.
+\end{remark}
+\begin{remark}
+    Note that $\norm{\cdot|A}_{\max}$ can fail to be multiplicative, even when $A$ is a domain. if this happens, $\widetilde{A}$ will fail to be a domain.
+\end{remark}
+\begin{remark}
+    \label{remark_34_5}
+    If $A$ is a domain, it follows from Corollary \ref{corollary_34_3}.c, that all irreducible components of $\Spec\widetilde{A}$ have the same Krull dimension. This can be compared with the following theorem.
+\end{remark}
+\begin{theorem}[Matumura Theorem 31.7]
+    For a local Noetherian domain $R$, the following conditions are equivalent.
+    \begin{enumerate}[1.]
+        \item $R$ is universally catenary.
+        \item $R[T]$ is catenary.
+        \item All irreducible components of $\Spec R$ (the completion $\widehat{R}=\varprojlim R/\m^j$) have the same Krull dimension which will then be equal to $\dim R$.
+    \end{enumerate}
+\end{theorem}
+
+%11/19
+\subsection{The $G_+$-spaces $\Sp A$ and Its Structure Sheaf}
+As usual, we denote $\K$ for the ultrametric, non-discrete, complete field.
+\begin{definition}
+    \label{definition_35_5}
+    Let $A$ be an affinoid $\K$-algebra, $m\in\N$ and $(f_0,\cdots,f_m)\in A^{m+1}$ be such that 
+    \begin{equation*}
+        \langle f_0,\cdots,f_m\rangle = A.
+    \end{equation*}
+    Then we define,
+    \begin{equation*}
+    \cR(f_0|f_1,\cdots,f_m)=\{x\in\Sp A\sep 0\leq i\leq m,\ab{f_i(x)}\leq \ab{f_0(x)}\}.
+    \end{equation*}
+    This is sometimes denoted by $\cR_+(f_0|f_1,\cdots,f_m)$ or $\cR_{\Sp A}(f_0|f_1,\cdots,f_m)$ to avoid confusions.
+\end{definition}
+\begin{proposition}
+    \label{fact_35_1}
+    We have following properties for sets of the form in Definition \ref{definition_35_5}.
+    \begin{enumerate}[1.]
+        \item $\cR(f_0|f_1,\cdots,f_m)=\cR(f_0|f_0,f_1,\cdots,f_m)$.
+        \item $\cR(f_0|f_1,\cdots,f_m)\cap \cR(g_0|g_1,\cdots,g_m)=\cR\left(f_0g_0|\{f_ig_j\}_{\substack{0\leq i\leq m\\0\leq j\leq n}}\right)$.
+        \item For any $g\in A^\times$, $\cR(f_0|f_1,\cdots,f_m) = \cR(gf_0|gf_1,\cdots,gf_m)$. 
+        \item If $\K$ is algebraically closed, $r\in\K^\times$, $\underline{\xi}\in (\K^\circ)^n$. By identifying $\Sp\T_n$ with $\K^n$, we have 
+        \begin{equation*}
+            \cR(r|\{X_i-\xi_i\}_{1\leq i\leq n}) = \{\underline{x}\in(\K^\circ)^n\sep \ab{\underline{x}-\underline{\xi}|\K}\leq r\}.
+        \end{equation*}
+    \end{enumerate}
+\end{proposition}
+\begin{definition}
+    \label{definition_35_2}
+    The set of those sets as in Definition \ref{definition_35_5} is denoted by either $\Rat_A$ or $\Rat_{\Sp A}$. We equip $\Sp A$ with the topology for which $\Rat_A$ or $\Rat_{\Sp A}$ is the set of rational open subsets of $\Sp A$. (i.e. the subsets of the form of Definition \ref{definition_35_5} and the Grothendieck topology for which the all of $\Rat_{\Sp A}$ are forced to be quasicompact).
+\end{definition}
+\begin{definition}
+    \label{definition_35_3}
+    For affinoid $\K$-algebras $A,C$, and $\Omega\in\Rat_{\Sp A}$, we denote,
+    \begin{equation}
+        \cF_\Omega\defeq\{\varphi\in\Hom_{\mathrm{Aff}_\K}(A,C)\sep (\Sp(\varphi))(\Sp C)\subseteq\Omega\}.
+    \end{equation}
+    We also denote $A\to\cR(\Omega)=\cR_{\Sp A}(\Omega)$ for the representing object of this functor.
+\end{definition}
+\begin{remark}
+    \label{remark_35_1}
+    If this is indeed representable then by applying the universal property with $C=k(x)$ for $x\in\Sp A$ or $x\in\Sp(\cR(\Omega))$, one sees that the map 
+    \begin{equation*}
+    \Sp(\cR(\Omega))\to \Sp A
+    \end{equation*}
+    obtained by applying $\Sp$ to $A\to\cR(\Omega)$ is injective with image $\Omega$.
+\end{remark}
+Of course, one needs to show that $\cF_\Omega$ is indeed representable.
+\begin{proposition}
+    \label{proposition_35_1}
+    If $\Omega = \cR(f_0|f_1,\cdots,f_m)\in\Rat_{\Sp A}$, then $\cF_\Omega$ is represented by the affinoid $\K$-algebra $B$ such that 
+    \begin{equation*}
+    B \defeq A\langle X_1,\cdots,X_m\rangle/\langle f_0X_1-f_1,\cdots,f_0X_m-f_m\rangle A\langle X_1,\cdots,X_m\rangle.
+    \end{equation*}
+    Together with the composition,
+    \begin{equation*}
+        \beta:A\to A\langle X_1,\cdots,X_m\rangle\stackrel{\pi}{\to}B,
+    \end{equation*}
+    $\beta(f_0)\in B^\times$ and the induced morphism $A_{f_0}\to B$ (universal propety of the localization $A_{f_0}$) has dense image.
+\end{proposition}
+\begin{proposition}
+    \label{fact_35_2}
+    If 
+    \begin{equation*}
+        \langle f_0,\cdots,f_m\rangle_A = A,
+    \end{equation*}
+    then there is $\varepsilon\in (0,\infty)$ such that 
+    \begin{equation*}
+        \forall x\in\Sp A, \max_{0\leq i\leq m}\ab{f_i(x)}\geq \varepsilon.
+    \end{equation*}
+    If $(\varphi_0,\cdots,\varphi_m)$ is such that 
+    \begin{equation*}
+        \forall 0\leq i\leq n, \norm{f_i-\varphi_i|A}_{\max}<\varepsilon.
+    \end{equation*}
+    Then 
+    \begin{equation*}
+        \langle\varphi_0,\cdots,\varphi_m\rangle_A=A\text{ and } \cR_{\Sp A}(f_0|f_1,\cdots,f_m)=\cR_{\Sp A}(\varphi_0|\varphi_1,\cdots,\varphi_m).
+    \end{equation*}
+\end{proposition}
+\begin{proof}
+    Recall the result of Problem 6 of Sheet 5.
+    \begin{equation*}
+    \max_{x\in\Sp A}\{\ab{f_0(x)},\cdots,\ab{f_m(x)}\}\geq \varepsilon.
+\end{equation*}
+In particular on $\cR_{\Sp A}(f_0|f_1,\cdots,f_m)$, the maximum is attained at $f_0$ hence, for $x\in \cR_{\Sp A}(f_0|f_1,\cdots,f_m)$, set $M_x=\ab{f_0(x)}$ then $M_x\geq \ab{\varepsilon}$. 
+Suppose for some $i$, we have 
+\begin{equation*}
+    \ab{f_i(x)} = M_x.
+\end{equation*}
+By ultrametricity, 
+\begin{equation*}
+    \ab{\varphi_i(x)}<\ab{f_i(x)}\Rightarrow \norm{f_i-\varphi_i}_{\max} \geq M_x.
+\end{equation*}
+Hence $\ab{\varphi_i(x)} = M_x$. By the same argument, if $\ab{f_i(x)}<M_x$, then so is $\ab{\varphi_i(x)}<M_x$. In particular, the equality holds for $\varphi_0$, hence 
+\begin{equation*}
+    \cR_{\Sp A}(f_0|f_1,\cdots,f_m)\subseteq \cR_{\Sp A}(\varphi_0|\varphi_1,\cdots,\varphi_m).
+\end{equation*}
+By the symmetry of the argument, the other direction of the inclusion holds, hence the statement is shown.
+\end{proof}
+\begin{proposition}
+    \label{proposition_35_2}
+    Let $B,\Omega$ be as in Proposition \ref{proposition_35_1}. Every rational open subset $\Xi\subseteq\Sp B$ has the form 
+    \begin{equation*}
+        \Xi=\cR_{\Sp B}(a_0|a_1,\cdots,a_m)
+    \end{equation*}
+    where $a_i\in A$ for each $i$ and 
+    \begin{equation*}
+        \langle a_0,\cdots,a_m\rangle = A, \cR_{\Sp A}(a_0|a_1,\cdots,a_m)\subseteq\Omega.
+    \end{equation*}
+\end{proposition}
+\begin{corollary}
+    \label{corollary_35_1}
+    In the situation of Proposition \ref{proposition_35_2}, the bijection mentioned in Remark \ref{remark_35_1} identifies 
+    \begin{equation*}
+        \{\Xi\in\Rat_{\Sp A}\sep \Xi\subseteq\Omega\}
+    \end{equation*}
+    with $\Rat_{\Sp B}$ and this is an isomorphism of $G_+$-spaces.
+\end{corollary}
+\begin{proposition}
+    \label{fact_35_3}
+    For $\Xi$ as in Proposition \ref{proposition_35_2}, and its image $\Xi'\subseteq\Omega\subseteq\Sp A$ in $\Sp A$, the map 
+    \begin{equation*}
+        \cF_\Xi(C)\ni(B\stackrel{\gamma}{\to}C)\mapsto \gamma(B)\in\cF_{\Xi'}(A),
+    \end{equation*}
+    is a bijection. Thus $\cR_{\Sp A}|_\Omega\simeq\cR_{\Sp B}$ under Remark \ref{remark_35_1} and Corollary \ref{corollary_35_1}.
+\end{proposition}
+\begin{definition}
+    Let $\langle f_1,\cdots,f_N\rangle = A$. The rational sieve defined by these $f_1,\cdots,f_N$ is the (obviously covering) sieve generated by the sets 
+    \begin{equation*}
+        \{\cR_{\Sp A}(f_i|f_1,\cdots,f_N)\}_{1\leq i\leq N}.
+    \end{equation*}
+\end{definition}
+\begin{proposition}
+    \label{fact_35_4}
+    Let $V_i=\cR(f_{i,0}|f_{i,1},\cdots,f_{i,n_i})$ for $1\leq i\leq m$ generate a covering sieve of $\Sp A$. Set 
+    \begin{align*}
+        J &= \{\vec{j}=(j_i)_{i=1}^m\sep 1\leq i\leq m, 0\leq j_i\leq n_i\},\\
+        J_0 &= \{\vec{i}\in J\sep \exists 1\leq i\leq m, \st j_i=0\}.
+    \end{align*}
+    For each $j\in J$, we denote,
+    \begin{equation*}
+        f_{\vec{j}}=\prod_{i=1}^m f_{i,j_i}.
+    \end{equation*}
+    For all $x\in \Sp A$, we have 
+    \begin{equation*}
+        \max_{i\in J_0}\ab{f_{\vec{j}}}=\max_{\vec{i}\in J}\ab{f_{\vec{j}}(x)}
+    \end{equation*}
+    and such maximum is positive.
+\end{proposition}
+\begin{proposition}
+    \label{proposition_35_3}
+    Every covering sieve of $\Sp A$ contains a rational sieve.
+\end{proposition}
+\begin{proof}
+    In the situation of Proposition \ref{fact_35_4}, the rational sieve generated by $\{f_{j}\sep \vec{j}\in J_0\}$ is contained in $\sS$.
+\end{proof}
+\begin{definition}
+    \label{definition_35_5_1}
+    Let $\Omega\in\Rat_{\Sp A}$. For a sieve $\sS$ in $\Omega$, the Laurent order $\mathrm{o}_L(\sS)$ is defined in the following way.
+    \begin{enumerate}[i.]
+        \item $\mathrm{o}_L(\sS)=0$ if and only if $\sS$ is the all sieve.
+        \item If $\mathrm{o}_L(\sS)\leq d-1$ has already been defined. Then $\mathrm{o}_L(\sS)\leq d$ if and only if there is $g\in \cR_{\Sp A}(\Omega)$ such that 
+        \begin{equation*}
+            \mathrm{o}_L(\sS|_{\cR_\Omega(g|1)}),\mathrm{o}_L(\sS|_{\cR_\Omega(1|g)})\leq d-1.
+        \end{equation*}
+    \end{enumerate}
+    The Laurent order $\mathrm{o}_L(\sS)$ is the smallest $d\in\N$ such that $\sS$ has laurent order at most $d$. If there is no such $d$ exists, we set it to be $\infty$.
+\end{definition}
+\begin{proposition}
+    \label{fact35_5}
+    If $\sT\subseteq\sS$, then $\mathrm{o}_L(\sS)\leq \mathrm{o}_L(\sT)$.
+\end{proposition}
+\begin{lemma}
+    \label{lemma_35_1}
+    Let $G=\{g_i\sep 1\leq i\leq m\}$ be a non-empty subset of $\cR_{\Sp A}(\Omega)^\times$. Then the rational sieve generated by $g_i$-s has finite Laurent order.
+\end{lemma}
+\begin{proposition}
+    \label{proposition_35_4}
+    A sieve $\sS$ in $\Omega$ is covering if and only if $\mathrm{o}_L(\sS)<\infty$. 
+\end{proposition}
+\begin{proof}
+    In the situation of Lemma \ref{lemma_35_1}, for the rational sieve generated by $G$, perform induction on 
+    \begin{equation*}
+        \#\{g\in G\sep g\not\in\cR_{\Sp A}(\Omega)^\times\}.
+    \end{equation*}
+\end{proof}
+\begin{proposition}
+    \label{proposition_35_5}
+    Let $\cG$ be a presheaf on $\Rat_{\Sp A}$ such that 
+    \begin{equation*}
+        0\to\cG(\Omega)\to\cG(\Omega_1)\oplus\cG(\Omega_2)\to \cG(\Omega_1\cap\Omega_2)\to 0
+    \end{equation*}
+    is exact for any $g\in \cR_{\Sp A}(\Omega)$ and $\Omega_1=\cR_\Omega(g|1),\Omega_2=\cR_\Omega(1|g)$. Then ,
+    \begin{equation*}
+        \cG\to(\Sheaf\cG)|_{\Rat_{\Sp A}}
+    \end{equation*}
+    is an isomorphism.
+\end{proposition}
+\begin{proposition}
+    \label{propostion_35_6}
+    Let $\sX$ be the class of sheaves $\cG$ on $\Sp A$ such that the exactness in Proposition \ref{proposition_35_5} holds under the assumption of Proposition \ref{proposition_35_5}. Then $\sX$ together with the functor $\cF\to\cF(\Omega)$ for any $\Omega\in\Rat_{\Sp A}$ satisfies the assumption of Proposition 2.4.3. Thus 
+    \begin{equation*}
+        \forall \Omega\in\Rat_{\Sp A}, p\geq0\Rightarrow H^p(\Omega,\cG)=0.
+    \end{equation*}
+    In particular, Tate acyclicity follows.
+\end{proposition}
+\subsection{Examples of Van der Put points}
+Obtaining a list of all elements of $(\Sp\T_n)^*$ by hand where $\K$ is algebraically closed. This was done in the second half of the exercise sheets of the previous term. Recall Proposition \ref{proposition_9_3} and Definition \ref{definition_9_9} for Van der Put points. These conditions would not change if the set of all open subsets was replaced by the set of rational open subsets.
+\begin{remark}
+    These Van der Put points are elementary example of topos points.
+\end{remark}
+\subsection{The Huber-Schneider-van-der-Put Theorem}
+We consider a filed $\K$ which is complete with respect to a non-discrete valuation $\ab{\cdot}$ as usual.
+\begin{theorem}
+    \label{theorem_36_8}
+    Let $A$ be an affinoid $\K$-algebra and $X=\Sp A$. We will denote for $v/\simeq\in \Spa(A,A^\circ)$,
+    \begin{equation}
+         \label{theorem_36_8_1}
+        \xi_{v/\simeq} \defeq \left\{\cR_{\Sp A}(f_0|f_1,\cdots,f_m)\sep \substack{v/\simeq\in\cR_{\Spa(A,A^\circ)}(f_0|f_1,\cdots,f_m)\\\langle f_0,\cdots,f_m\rangle=A}\right\}.
+    \end{equation} 
+    Then we have a homeomorphism,
+    \begin{equation}
+        \label{theorem_36_8_2}
+        \Spa(A,A^\circ)\ni v/\simeq\stackrel{\sim}{\longmapsto}\xi_{v/\simeq}\in X^*_{\Rat_X}.
+    \end{equation}
+    The space $\Spa(A,A^\circ)$ is a spectral space of Krull dimension $\dim A$.
+\end{theorem}
+\begin{corollary}
+    \label{corollary_36_1}
+    By Proposition 2.4.1, we have the equivalence of sheaves (of sets, groups, rings, modules) between sheaves on $\Sp A$ and $\Spa(A,A^\circ)$. It will follow from Lemma \ref{lemma_35_1} hat this sends the structure sheaf on $\Sp A$ to the structure sheaf on $\Spa(A,A^\circ)$.
+\end{corollary}
+\begin{example}
+    In 6.3, or on the exercise sheets in the previous term, the valuation for any van der Put points of $\Sp\T_n$ was 
+\end{example}
+\begin{proposition}
+    \label{proposition_36_1}
+    If $A$ is any complete nat ring, then 
+    \begin{align*}
+        A\langle X_1,\cdots,X_m\rangle^\circ &= A^\circ\langle X_1,\cdots,X_m\rangle,\\
+        A\langle X_1,\cdots,X_m\rangle^\dcirc &= A^\dcirc\langle X_1,\cdots,X_m\rangle.
+    \end{align*}
+\end{proposition}
+\begin{proof}[Sketch of Proof]
+    In both cases, the inclusions $\subseteq$ are clear from the description of the topology on $A\langle X_1,\cdots,X_m\rangle$. For the other directions, we can proceed by induction on $m$. Then only $A\langle T\rangle $ has to be considered. One easily checks that 
+    \begin{equation*}
+        f\in A\langle T\rangle^\dcirc\iff Tf\in A^\dcirc, f\in A\langle T\rangle^\circ\iff Tf\in A\langle T\rangle^\circ.
+    \end{equation*}
+    It then suffices to show that $f_0\in A^\circ$ (resp. $f_0\in A^\dcirc$) when $f\in A\langle T\rangle^\circ$ (resp. $A\langle T\rangle^\dcirc$) as the ${\frac {f-f_0} T}\in A\langle T\rangle^\circ$ (resp. $\in A^\dcirc\langle T\rangle$) and $f_k\in A^\circ$ (resp. $f_k\in A^\dcirc$) follows by induction on $k$.
+    \par That $f_0\in A^\dcirc$ where $f\in A\langle T\rangle^\dcirc$ follows from containing of 
+    \begin{equation*}
+        A\langle T\rangle \stackrel{f\mapsto f_0\defeq f(0)}{\longrightarrow} A.
+    \end{equation*}
+    Also the above equation is a surjection where the target ring carries the quotient topology, thus an adic morphism. It follows that $\varphi(M)$ is bounded in $A$ if $M\subseteq A\langle T\rangle$ is bounded. Appllying this to $M=f^N$ gives $f_0\in A^\circ$.
+\end{proof}
+We would like to investigate the condition,
+\begin{equation}
+\label{equation_36_3}
+v/\simeq\in\cR_{\Spa(A,A^\circ)}(f_0|f_1,\cdots,f_m)
+\end{equation}
+in Theorem \ref{theorem_36_8}. Does it depend only on 
+\begin{equation}
+    \label{equation_36_4}
+    \Omega = \cR_{\Sp A}(f_0|f_1,\cdots,f_m),
+\end{equation}
+or does it depend on the special representation of \eqref{equation_36_4} of $\Omega$. It turns out that \eqref{equation_36_3} depends only on $v$ and $\Omega$.
+\begin{lemma}
+    \label{lemma_36_1}
+    Let $m\in\N$ and $(f_i)_{i=0}^m\in A^{m+1}$ be such that 
+    \begin{equation*}
+        \langle f_0,\cdots,f_m\rangle_A = A.
+    \end{equation*}
+    Consider 
+    \begin{equation*}
+        \Omega =\cR_{\Sp A}(f_0|f_1,\cdots,f_m),\Omega'=\cR_{\Spa(A,A^\circ)}(f_0|f_1,\cdots,f_m).
+    \end{equation*}
+    Put $B^\triangleleft\defeq\cO_{X'}(\Omega')$ where $X'=\Spa(A,A^\circ)$, $B^+=\cO_{X'}^+(\Omega')$ as in Theorem 3 and $B=\cO_X(\Omega)$. Then $(B^\triangleleft,B^+)$ is a Huber pair, in particular, $B^\triangleleft$ has a topology and $B^+\subseteq B^\triangleleft$ is an open subring. Moreover, the following are true.
+    \begin{enumerate}
+        \item The $\K$-algebra $B^\triangleleft$ is affinoid and the topology of an affinoid $\K$-algebra coincides with the topology on $B^\triangleleft$. Furthermore, $B^+=(B^\triangleleft)^\circ$.
+        \item If $(A,A^\circ)\to (C,C^\circ)\stackrel{\gamma}{\to}$ is an element of $\cF_{\Omega'}(C,C^\circ)$ with $C$ an affinoid $\K$-algebra (see Theorem 3) then $(A\stackrel{\gamma}{\to}C)\in\cF_{\Omega}(C)$.
+        \item The morphism $B\to B^\triangleleft$ obtained by appying this to $C=B^\triangleleft$ and using the universal property of $B$ is an isomorphism.
+        \item We find $v/\simeq\in\Omega'$ for $v/\simeq\in\Spa(C,C^\circ)$ if and only if $v$ can be extended to an element of $\Spa(B,B^\circ)$ which extension is unique if it exists. In particular, $\Omega'$ is uniquely determied by $\Omega$.
+    \end{enumerate}
+\end{lemma}
+\begin{proof}
+    By Fact 6.1.15, the ideal,
+    \begin{equation*}
+        \langle f_0X_i=f_i\rangle_{A\langle X_1,\cdots,X_m\rangle}
+    \end{equation*}
+    ? in (3.4.1) is already closed, hence 
+    \begin{equation*}
+        I = \langle f_1-X_1f_0,\cdots,f_m-X_mf_0\rangle
+    \end{equation*}
+    in (3.4.1).  By comparison with (6.2.5), $B^\triangleleft\simeq B$ hence $B^\triangleleft$ is indeed an affinoid $\K$-algebra with its topology from 6.1. By Theorem 3, $B^+$ is the integral closure of the image of $A^\circ\langle X_1,\cdots,X_m\rangle=A\langle X_1,\cdots,X_m\rangle^\circ$ by Proposition \ref{proposition_36_1} in $B^\triangleleft$. This is contained in $B^\circ$ (as $(B^\triangleleft,B^+)$ is a Huber pair) but $(B^\triangleleft)^\circ$ is integral over the image by applying Proposition 6.1.8 $A\langle X_1,\cdots,X_m\rangle\to B^\triangleleft$. Thus $B^+=(B^\triangleleft)^\circ$. The second part is trivial and the third follows by composing (3.4.1) with 
+\end{proof}
+\begin{remark}
+    It is possible in Lemma \ref{lemma_36_1}.4 that $v$ extends (uniquely ) to an element of $\Cont(B)\backslash\Spa(B,B^\circ)$. 
+\end{remark}
+\begin{corollary}
+    In particular, \eqref{equation_36_3} does indeed depend only on $v$ and $\Omega$ and not on a specific representation \eqref{equation_36_4} of $\Omega$.
+\end{corollary}
+
+\begin{proof}[Proof of Theorem \ref{theorem_36_8}]
+    We now need to show that Equation \eqref{theorem_36_8_1} indeed defined a van der Put point. For monotonicity, let $\Theta\subseteq\Omega$ and $\Theta\in\xi_v$ which is the right hand side of \eqref{theorem_36_8_2}. 
+    We must show $\Omega\in\xi_v$. For this, let $C=\cO_{\Sp A}(\Theta)$ and $B=\cO_{\Sp A}(\Omega)$. Restriction to $\Theta$ defines a morphism $B\to C$ of affinoid $\K$-algebra and map $B^\circ$ to $C^\circ$ as we are in the Tate case, hence bounded subsets of $B$ stay bounded in $C$.
+    By Lemma \ref{lemma_36_1}, $\Theta\in\xi_v$ means that $v$ extends to a continuous valuation $\mu$ of $C$ such that $\mu(C^\circ)\subseteq [0,1]_{\Gamma_\mu}$. Then the composition of $\mu$ with $B\to C$ defines a similar extension of $v$ to $B$. 
+    \par That $X_\in \xi_v,\emptyset\not\in\xi_v$ are clear ($X=\cR_{\Spa}(1|), \emptyset=\cR(0|1)$). For stability under finite intersection in $X=\Sp A$, use 
+    \begin{equation*}
+        \cR_X(f_0|f_1,\cdots,f_m)\cap \cR_X(g_0|g_1,\cdots,g_n) = \cR_X(f_0g_0|f_ig_j)_{i,j}
+    \end{equation*} 
+    and $v(f_0)\geq v(f_i),v(g_0)\geq v(g_j)$ as both open sets on the left hand side are in $\xi_v$, hence 
+    \begin{equation*}
+        v(f_0g_0)\geq v(f_ig_j)
+    \end{equation*}
+    and the right hand side is in $\xi_v$ as well.
+    \par Let $\sS$ be a covering sieve for $\Omega\in\Rat_X$ and assume that $\Omega\in \xi_v$. We now show $\xi_v\cap \sS\not=\emptyset$. By Proposition \ref{proposition_9_2}.3, $\sS$ contains a rational sieve defined by say $g_1,\cdots,g_N$ and we may replace $\sS$ with that sieve. Then not all $v(g_i)\not=0$ as $\langle g_1,\cdots,g_N\rangle = A$.
+    Without loss of generality, $v(g_1)$ be the largest among all $v(g_i)$. Then $\cR_X(g_1|g_2,\cdots,g_N)\in\xi_v\cap\sS$ by \eqref{theorem_36_8_2}. We have finished proof that \eqref{theorem_36_8_2} indeed defines a van der Put point.
+    \par It is still reasonable to show that \eqref{theorem_36_8_1} is indeed a bijection. Let $\xi\in(\Sp A)^*_{\Rat_X}$. For $f\in A$, we write $f\sim 0$ if for all $\varepsilon\in\K^\times$, $\cR_X(\varepsilon|f)\in\xi$. In this case, we also write $f\preceq g$ for all $g\in A$. If $f\not\sim0,g\not\sim 0$, there is $\varepsilon\in\K^\times$ such that 
+    \begin{equation*}
+        \cR_X(f|\varepsilon),\cR_X(g|\varepsilon)\in\xi.
+    \end{equation*}
+    Note that $\cR_X(\varepsilon|f)\cup\cR_X(f|\varepsilon)$, hence one of the open sets on the right hand side must be in $\xi$. Do the same for $g$ and choose the smallest of the two $\varepsilon$. We say $f\succeq g$ if 
+    \begin{equation*}
+        \cR_X(f|g,\varepsilon)\in\xi.
+    \end{equation*}
+    Otherwise, $\cR_X(g|f,\varepsilon)\in\xi$. (Otherwise, $\cR_X(\varepsilon|f,g)\in \xi$ but $\cR_X(f|\varepsilon)\in\xi$ hence $\cR_X(f|g,\varepsilon)\supseteq \cR_X(\varepsilon|f,g)\cap\cR_X(f|\varepsilon)$ is also in $\xi$). 
+    \par It is easy to see that this defines a partial ordering with allowed equivalence and with cancellation by any $h\not\sim0$ (Note that $\cR_X(f|g,\varepsilon)\in\xi$ does not depend on the choice of $\varepsilon$ as above, hence we may assume that $\cR_X(h|\varepsilon)\in\xi$ as well). 
+    \par Then $\cR_X(fh|gh,\varepsilon^2)\subseteq\cR_X(f|g,\varepsilon)$. We see that 
+    \begin{equation*}
+        A\ni f\stackrel{v}{\longmapsto} \begin{cases}
+            0,\quad(f=0),\\
+        f/\sim,\quad(f\not=0)
+        \end{cases}\in\mathrm{Frac}(\{a\in A\sep a\not\sim0\})\cup\{0\}
+    \end{equation*}
+    defines an element of $\Spa(A,A^\circ)$. One checks that $\xi\to v_\xi,v\mapsto \xi_v$ are equivalent to each other. That $\Rat_X$ is in bijection with $\Rat_{\Spa(A,A^\circ)}$ is by Lemma \ref{lemma_36_1}, and the comparison of structure sheaves is by Lemma \ref{lemma_36_1} as well.
+    \par That $\Spa(A,A^\circ)$ is a spectral space is by Theorem \ref{theorem_21_2} or by Proposition 2.1.4. It then remains to show the assertion about Krull-dimensions.
+\end{proof}
+
+\begin{proposition}
+    \label{propostion_37_2}
+    Let $A=(A^\triangleleft,A^+)$ be any Huber pair and $x\in \Sp A$. The equivalence class of $A\stackrel{v}{\to}\Gamma\cup\{0\}$, $\Gamma$ being generated by the non-zero values of $v$. If $x$ is analytic $\Gamma$ has a largest proper xonvex subgroup $\Gamma^{\max}$. We may take 
+    \begin{equation}
+        \Gamma^{\max}=\{\gamma\in\Gamma\sep v(s)\leq \gamma^m\leq v(s)^{-1}\}.
+        \label{proposition_37_2_5}
+    \end{equation}
+    Here $s\in A^\dcirc\backslash\supp v$.
+\end{proposition}
+\begin{proof}
+    Since $x$ is analytic, $\supp v$ fails to be open. Since Huber rings are are (tn1), $A^\dcirc$ is an open subgroup. Hence $A^\dcirc\not\subseteq \supp v$ as otherwise $\supp v$ would be an open prime ideal.
+    \par There is these $s$ as above and it suffices to show that Formula \eqref{proposition_37_2_5} indeed gives a largest proper convex subgroup. We have 
+    \begin{equation*}
+        \Gamma^{\max}\subsetneq\Gamma
+    \end{equation*}
+    as $v(s)\in\Gamma\backslash\Gamma^{\max}$ (n.b. $0<v(s)<1$, hence \eqref{proposition_37_2_5} fails for $\gamma=v(s)$ with $m=2$).
+    \par Let $\vartheta\in\Gamma\backslash\Gamma^{\max}$, we need to show that $\vartheta$ is not an element of any proper convex subgroup. Without loss of generality, assume $\vartheta<1$ (otherwise replace it with $\vartheta^{-1}$). We claim 
+    \begin{equation}
+        \Gamma = \bigcup_{n\in\N}[\vartheta^n,\vartheta^{-n}]_\Gamma.\label{proposition_37_2_6}
+    \end{equation}
+    Showing that $\Gamma$ is its only convex subgroup containing $\vartheta$. Indeed let $\gamma\in\Gamma$, to show that it belongs to \eqref{proposition_37_2_6}, we may assume $\gamma<1$. By Fact 3.2.1, $K_{v<\gamma}$ is an open subgroup of $(A,+)$. 
+    Since $s\in A^\dcirc$, there is then $n\in \N$ such that $v(s^n)\in K_{v<\gamma}$, hence $v(s)^n<\gamma<1$. Since $\vartheta$ is not an element of \eqref{proposition_37_2_5}, there is $m\in\N$ such that $\vartheta^m<v(s)$. Then $\gamma\geq\vartheta^{nm}$ showing that $\gamma$ is an element of \eqref{proposition_37_2_6}.
+\end{proof}
+\begin{corollary}
+    \label{proposition_37_2_a}
+    The equivalence class of $\mu=v/\Gamma^{\max}$. 
+    \begin{equation*}
+        \mu(a) = \begin{cases}
+            0,\quad(v(a) = 0),\\
+            v(a)\Gamma^{\max},\quad(v(a)\not=0).
+        \end{cases}
+    \end{equation*}
+    defines the most generic vertical generalization of $v$ which is still analytic.
+\end{corollary}
+\begin{proof}
+    Let $(v/H)/\sim$ be any vertical specialization of $v$, $A\subseteq \Gamma$ being a convex subgroup. If $H=\Gamma$, then,
+    \begin{equation*}
+        K_{\mu<1}=\{a\in A\sep v(a)=0\}=\supp v
+    \end{equation*}
+    fails to b a neighborhood of $0$. Thus, $\mu$ cannot be continuous.
+\end{proof}
+\begin{proposition}
+    \label{proposition_37_3}
+    Let $(A,A^+)$ be a Huber pair where $A$ is an analytic ring. Then all specialization in $X=\Spa(A,A^+)$ are vertical. If $x$ and $y$ are points of $X$ where ultimate vertical generalization (i.e. the most generic generalization) differ, then $x$ and $y$ have distinguished neighborhoods. 
+\end{proposition}
+
+\begin{proof}
+    That way specialization must be vertical follows from Proposition 1.5.4 or Proposition 1.5.5 and Fact 3.2.5. In our case, there are no open prime ideals hence way generalized horizontal specialization is horizontale. Also let $\Gamma$ be generated by the values of $v$ as above. There are finitely many $(s_1,\cdots,s_n)\in A^\dcirc$ such that $A=\langle s_1,\cdots,s_m\rangle_A=A$ and if $\gamma\in\Gamma$ then all $v(s^n)\gamma<1$ when $n\in\N$, by continuity. $s^n$-s also generate $a$ hence there are $a_i$ such that 
+    \begin{equation*}
+        1 = \sum_{i}a_is_i^n.
+    \end{equation*}
+    Then $v(a_i)\geq \gamma$ at least once as as otherwise all $v(a_is_i^n)<1$. Thus there are only vertical specilizations and the final claim follows from.
+\end{proof}
+
+\begin{proposition}
+    \label{proposition_37_4}
+    Let $X$ be a spectral space. Then two arbitrary points $x,y$ have distinguished neighborhoods in $X$ if and only if they have no common generalizations.
+\end{proposition}
+\begin{proof}
+    If $\eta$ is a generalization of $x$, then every neighborhood of $x$ contains $\eta$. Thus if $\eta$ is a common generalization every neighborhood of $x$ or $y$ contains $\eta$.
+    \par Let $x,y$ have no common generalization. Note that the set $G_x$ of  ? ? of $x$ is 
+    \begin{equation*}
+        G_x=\bigcap_{x\in \Omega}\Omega,
+    \end{equation*}
+    where $\Theta,\Omega$ run over all quasi-compact open subsets. Then,
+    \begin{equation*}
+        \emptyset = G_x\cap G_y = \bigcap_{x\in \Omega}\bigcap_{y\in\Theta}(\Omega\cap\Theta).
+    \end{equation*}
+    Then $\Theta\cap\Omega$ are closed in $X^{\con}$ and $X^{\con}$ is quasi-compact, thus there are $(\Theta_i)_{i=1,\cdots, N},(\Omega_i)_{i=1,\cdots,N}$ making the right hand side empty. Then,
+    \begin{equation*}
+        \Theta=\bigcap_{i=1}^N\Theta_i,\Omega=\bigcap_{i=1}^N\Omega_i,
+    \end{equation*} 
+    are disjoint neighborhood of $y,x$ in $\overline{X}$.
+\end{proof}
+
+%11/30
+\begin{proposition}
+    \label{fact_38_1}
+    Let $A=(A^\triangleleft,A^\dcirc)$ be a Huber pair which is Tate. If $x,y\in\Spa A$ and $\supp x\not=\supp y$, then $x$ and $y$ have disjoint neighborhoods. 
+\end{proposition}
+\begin{proof}
+    Without loss of generality, there is $a\in A$ such that $\ab{a}_y=0$ but $\ab{a}_x\not=0$. Let $s\in A^\dcirc\cap {A^\triangleleft}^\times$. By the continuity of $\ab{\cdot}_x$, there is $m\in\N$ such that 
+    \begin{equation*}
+    \ab{s^m}_x\leq\ab{a}_x.
+    \end{equation*}
+    Then $x\in\cR_{\Spa A}(a|s^m)$ and $y\in\cR_{\Spa A}(s^{m+1}|a)$ and 
+    \begin{equation*}
+        \cR_{\Spa A}(a|s^m)\cap \cR_{\Spa A}(s^{m+1}|a) \subseteq \cR_{\Spa A}(s^{m+1}|s^m)=\cR_{\Spa A}(s|1) = \emptyset.
+    \end{equation*}
+\end{proof}
+\begin{proof}[Another Proof of Proposition \ref{proposition_37_3}]
+    Let $\xi$ and $\nu$ be the ultimate vertical generalization of $x,y$. By Proposition \ref{fact_38_1}, without loss of generality, 
+    \begin{equation*}
+        \supp x = \supp y = \p.
+    \end{equation*}
+    Also without loss of generality, there are $a,b\in A$ such that 
+    \begin{equation*}
+        \ab{a}_\xi\leq \ab{b}_\xi, \ab{b}_\nu<\ab{a}_\nu.
+    \end{equation*}
+    Let $s\in A^\dcirc\cap A^\times$. Then $\ab{b}_\nu<\ab{a}_\nu$ implies the existence of $m\in\N$ such that 
+    \begin{equation*}
+        \ab{b^m}_y\leq \ab{sa^m}_y,
+    \end{equation*}
+    as 
+    \begin{equation*}
+        \Gamma_y^{\max} = \{\gamma\in\Gamma_y\sep \forall m\in\N,r^m\in (s,s^{-1})\}
+    \end{equation*}
+    by Proposition \ref{proposition_37_2_a}. Applying this to $r = {\frac {\ab{b}_x} {\ab{a}_x}}$ proves our claim, as $\gamma\Gamma^{\max}<1$ in $\Gamma_Y/\Gamma_Y^{\max}$. 
+    \par There is thus $m$ such that $\ab{b^m}_y\leq\ab{a^ms}_y$. For similar reason, $\ab{sa^{2m}}_x\leq\ab{b^{2m}}_x$. There is also $l\in\N$ such that $\ab{e}_\zeta\geq\ab{s^l}_\zeta$ where $\zeta\in\{x,y\}$ and $e\in\{a,b\}$. Then $x\in\cR_{\Spa A}(b^{2m}|sa^{2m},s^{2ml})$ with $y\in \cR_{\Spa A}(sa^m|b^m,s^{ml+1})$ and there are disjoint neighborhoods of $x,y$ ad their intersection is contained in 
+    \begin{equation*}
+        \cR_{\Spa A}(b^{2m},sa^{2m})\cap\cR_{\Spa A}(s^2a^{2m}|b^{2m})\subseteq\cR_{\Spa A}(s^2a^{2m}|sa^{2m})\subseteq\cR_{\Spa A}(s^2|s) = \cR_{\Spa A}(s|1)=\emptyset.
+    \end{equation*}
+\end{proof}
+To show $\dim\Spa (A,A^\circ)\leq \dim A$, we need the follwoing reformulation of Proposition \ref{proposition_37_2_a} for Huber pairs of that form
+\begin{proposition}
+    \label{proposition_38_5}
+    For all $\gamma\in\Gamma$, we have 
+    \begin{equation}
+        \label{equation_38_6}
+        \sup\{\sqrt[m]{x}\sep m\in\N,x\in\K^\times, \nu(x)\leq\nu(r^m)\} = \inf\{\sqrt[n]{\ab{k}}\sep n\in\N,k\in\K^\times,\nu(k)\geq r\}.
+    \end{equation}
+    Denoting this valu by $[r]\in(0,\infty)_\R$, $\Gamma\stackrel{[\cdot]_\R}{\to}\R$ is an order preserving group homomorphism and $\Gamma^{\max} = \ker([\cdot]_{\R})$. Moreover,
+    \begin{equation}
+        \label{equation_38_7}
+        \ab{k}=[\nu(k)]_\R.
+    \end{equation} 
+\end{proposition}
+\begin{proof}
+    For \eqref{equation_38_7}, note that $(k,1)\in\K^\times\times(0,1)_\N$ contributes to both sides of \eqref{equation_38_6}, showing \eqref{equation_38_7} provided that \eqref{equation_38_6} holds. 
+    Since $\K^\dcirc\cap\K^\times\not=\emptyset$ and by Proposition 3.2.1, the supremum of the left hand side of (1) is not empty. Applying this to $\gamma^{-1}$ also shows that the infimum on the right hand side of \eqref{equation_38_6} is not empty. If $(x,m)$ and $(k,n)$ contribute to the left hand side and right hand side. 
+    Then $\ab{x}^n\leq\ab{k}^m$ as otherwise $k^m\in\kappa^n\K^\dcirc$ thus $\nu(k^m)<\nu(x^n)$ and we have the contribution,
+    \begin{equation*}
+    \nu(r)^{mn}\leq\nu(k)^m<\nu(x)^n\leq\nu(r)^{mn}.
+    \end{equation*}
+    Thus the supremum $l$ on the left hand side is finite and $l\leq r$ where $r$ is the infimum on the right hand side. For fixed $m$ let, $l_m$ be the supremum on the left hand side taken only over $(x,m)$ with that $m$ as in \eqref{equation_38_6}, and let $r_n$ be defined similarly, taking the infimum on the right hand side only over $(k,n)$. We have 
+    \begin{equation*}
+    l=\lim_{m\to\infty}l_m, r = \lim_{n\to\infty}r_n,
+    \end{equation*}
+    as $l_{N-m}\geq l_n ((x,m)\to (\kappa^N,N-m))$ and $\gamma_{N-m}\leq r_m$. For $x\in\K$ such that $R=\ab{x}>1$, if $(x,m)$ contributes to the left hand side and $\sqrt[m]{\ab{x}}>{\frac {l_m} {\sqrt[m]{R}}}$ then $(x\kappa,m)$ contributes to the right handside, as $\sqrt[m]{\ab{x\kappa}}>l$. Thus 
+    \begin{equation*}
+        r_m\leq l_m\sqrt[m]{R},
+    \end{equation*}
+    and $m\to\infty$ shows 
+    \begin{equation*}
+        l=\lim_{m\to\infty}l_m = \lim_{m\to\infty}r_m = r.
+    \end{equation*}
+    One easily checks that $[\cdot]_\R$ is a group homomorphism. By the definition, when $s\in\K^\times\cap\K^\dcirc$, 
+    \begin{equation*}
+        \Ker([\cdot]_\R)=\{\gamma\in\Gamma\sep\forall n\in\N \nu(s)<\gamma^n<\nu(s^{-1})\}\stackrel{\text{\eqref{equation_36_5}}}{=}\Gamma^{\max}
+    \end{equation*}
+\end{proof}
+    For our claim, 
+    \begin{equation*}
+        \dim\Spa(A,A^\circ)=\dim A,
+    \end{equation*}
+    we need to show that $\rank(\Gamma)$ (i.e. the number of proper convex subgroups of $\Gamma$) is at most $\dim A+1$ where the equality holds for some $\nu$ as in Proposition \ref{proposition_38_5}. Let $\p=\supp\nu$ and 
+    \begin{equation*}
+        \p_0=\{a\in A^\circ\sep \exists \varepsilon\in\K^\dcirc, \nu(x)\leq\nu(\varepsilon)\}.
+    \end{equation*}
+    Then $p_0\in\Spec A^\circ$ and $A^\dcirc\in\p_0$. Also,
+    \begin{equation*}
+        \tilde{\p}=\p_0/A^\dcirc \in\Spec \tilde{A}.
+    \end{equation*}
+    Assume now that 
+    \begin{equation*}
+        \{0\} = \Gamma_0\subsetneq\Gamma_1\subsetneq\cdots\subsetneq \Gamma_d\subsetneq\Gamma
+    \end{equation*}
+    are convex subgroups. Then $\Gamma_d\subseteq\Gamma^{\max}$. Since $\Gamma$ is generated by the non-zero values of $\nu$, there are $a_i,b_i\in A\backslash\p$ such that 
+    \begin{equation*}
+        {\frac {\nu(a_i)} {\nu(b_i)}}\in\Gamma_i\backslash\Gamma_{i-1},\quad(1\leq i\leq d),
+    \end{equation*}
+    and we may assume $\nu(a_i)<\nu(b_i)$. For reasons of continuity, there is $\varepsilon\in\K^\times$ such that $\nu(s)\leq\min(\nu(b_1),\cdots,\nu(b_d))$. 
+    Replacing $X=\Spa A$ by $\Omega=\bigcap_{i=1}^d\cR_X(b_1|a_i,\varepsilon)$ ($\simeq\Spa(B,B^\circ)$ for some affinoid $B$, by Lemma \ref{lemma_36_1}) (and $A$ by $B$), we may assume that all $b_i\in A^\times$. Let $c_i = {\frac {a_i} {b_i}}\in A$. Then $r_i =\nu(c_i)\in\Gamma_i\backslash\Gamma_{i-1}$. Also by the convexity of $\Gamma_{i-1}$, 
+    \begin{equation}
+    \label{equation_38_8}
+    \forall n\in\N \gamma_i<\gamma_{i-1}^n
+    \end{equation}
+    otherwise, $\gamma_i\in[\gamma_{i-1}^n,1]_\Gamma\subseteq\Gamma_{i-1}$. 
+    \par Now let $P\in K6\circ[X-1,\cdots,X_d]\backslash\K^\dcirc[X_1,\cdots,X_d]$ and let $\alpha\in\N^d$ be maximal such that $\ab{P_\alpha}=1$. In this, $\N^d$ is ordered lexicographically such that $\alpha_j$ has a larger significance then $\alpha_i$ where $i<j$. By \eqref{equation_38_8} and the choice of $\alpha$ and since $\nu(P_\alpha)=1$ when $\ab{P_\alpha}=1$ (as $P_\alpha^\pm\in A^\circ)$.
+    \begin{equation*}
+        \nu(a^\alpha)=\nu(P_\alpha a^\alpha)>\nu(P_\beta a^\beta)=\nu(a^\beta)
+    \end{equation*}
+    forall $\beta\in\N^d\backslash\{\alpha\}$ such that $\ab{P_\beta}=1$. For all $\beta\in\N^d$ such that $\ab{P_\beta}<1$, we have 
+    \begin{equation*}
+        \nu(P_\beta a^\beta) = \nu(P_\beta)\nu(a^\beta)<\nu(P_\alpha a^\alpha)
+    \end{equation*}
+    as $\nu(a_i)\in\Gamma_{\max}$, thus $[\nu(a_i)]_\R=1$, hence 
+    \begin{equation*}
+        [\nu(P_\alpha a^\alpha)]_\R = [\nu(P_\alpha)]_\R\stackrel{\text{\eqref{equation_38_7}}}{=}\ab{P_\alpha}=1,
+    \end{equation*}
+    while
+    \begin{equation*}
+        [\nu(P_\beta a^\beta)]_\R=\ab{P_\beta}<1 
+    \end{equation*}
+    and $[\cdot]_\R$ is order preserving. Thus 
+    \begin{equation*}
+        \nu(P_\beta a^\beta)<\nu(P_\alpha a^\alpha)
+    \end{equation*}
+    for all $\beta\in\N\backslash\{\alpha\}$, showing that 
+    \begin{equation*}
+        \nu(P(a_1,\cdots,a_d))=\nu(a^\alpha)=\gamma^\alpha\in\Gamma^{\max}.
+    \end{equation*}
+    Thus, $P(a_1,\cdots,a_n)\not\in A^\dcirc$ since otherwise $\nu(P(a_1,\cdots,a_n))\not\in\Gamma^{\max}$ by \eqref{equation_38_5}. Thus, $a_1\mod{A^\dcirc},\cdots,a_d\mod{A^\dcirc}$ are algebraically independent in $\widetilde{A^\circ}=A^\circ/A^\dcirc$. By Corollay 6.13, for every $\mathfrak{q}\in\Spec\widetilde{A}$, 
+    \begin{equation*}
+        \mathrm{degtr}(k(\mathfrak{q})/k)\leq \dim A. 
+    \end{equation*}
+    Thus, $d\leq\dim A$ as desired. For $\dim\Spa(A,A^\circ)$ we need machinery from \S5.2
 \begin{thebibliography}{9}
 \bibitem{Huber}
 Huber, R \emph{Continuous valuations}, Mathematische Zeitschrift.
